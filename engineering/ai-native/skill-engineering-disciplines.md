@@ -17,8 +17,9 @@ related:
   - engineering/security/agent-skill-security.md
   - case-studies/vercel-v0-instant-navigations.md
   - standards/agent-interop-protocols.md
+  - case-studies/uber-agent-skills-platform.md
 source: "https://generativeprogrammer.com/p/5-software-disciplines-that-keep"
-updated: 2026-07-19
+updated: 2026-12-05
 ---
 
 # Skill Engineering Disciplines
@@ -71,6 +72,10 @@ to **optimising** (trace clustering surfaces hypotheses about which skills are
 missing, redundant, or misfiring). Failures become the next test scenarios — the
 runtime feedback edge of the [backpressure](agent-backpressure-loops.md) idea applied
 to skills rather than code.
+
+For four of the five disciplines in production — with ablation, clean-room evals, agent-filed
+papercuts and skills recompiled from a spec when the model changes — see
+[Uber's Agent Skills Platform](../../case-studies/uber-agent-skills-platform.md).
 
 ## Why it matters
 

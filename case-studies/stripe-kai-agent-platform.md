@@ -20,8 +20,9 @@ related:
   - standards/agent-interop-protocols.md
   - case-studies/uber-mcp-gateway.md
   - engineering/architecture/inference-serving-infrastructure.md
+  - case-studies/uber-agent-skills-platform.md
 source: "https://www.langchain.com/blog/how-stripe-built-their-knowledge-ai-platform-on-deep-agents"
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 # Stripe's Kai Agent Platform

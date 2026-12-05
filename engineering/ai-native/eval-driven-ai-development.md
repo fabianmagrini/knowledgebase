@@ -31,8 +31,9 @@ related:
   - engineering/ai-native/agentic-verification.md
   - engineering/architecture/agents-as-distributed-systems.md
   - reading/courses.md
+  - case-studies/uber-agent-skills-platform.md
 source: "https://gist.github.com/fabianmagrini/4399048fc0f1dd2261a1c126589f29ec"
-updated: 2026-10-31
+updated: 2026-12-05
 ---
 
 # Eval-Driven Development for AI Capabilities

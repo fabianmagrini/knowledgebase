@@ -27,8 +27,9 @@ related:
   - case-studies/uber-mcp-gateway.md
   - case-studies/x-web-rewrite.md
   - concepts/positive-friction.md
+  - case-studies/uber-agent-skills-platform.md
 source: "https://swizec.com/blog/stop-burning-tokens-on-code-review"
-updated: 2026-11-21
+updated: 2026-12-05
 ---
 
 # Linters Over AI Review

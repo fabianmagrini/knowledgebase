@@ -81,7 +81,8 @@ related:
   - case-studies/github-copilot-rust-migration.md
   - engineering/ai-native/dora-ai-capabilities.md
   - reading/durable-execution-for-agents.md
-updated: 2026-11-28
+  - case-studies/uber-agent-skills-platform.md
+updated: 2026-12-05
 ---
 
 # AI-Native Engineering — Overview
@@ -240,6 +241,10 @@ A map of the notes on building software with AI agents. They answer different qu
 - [Skill Engineering Disciplines](skill-engineering-disciplines.md) — skills decay, so treat them
   as first-class code: linting, evals, security scanning, dependency management, and observability
   across the context development lifecycle.
+- [Uber's Agent Skills Platform](../../case-studies/uber-agent-skills-platform.md) — those
+  disciplines in production at 5,000+ skills: ablation (with vs without the skill), a 5/80/15 eval
+  mix graded on trajectory, clean-room evals, agents filing their own papercuts, skills compiled
+  from a spec per model, and cost per invocation *(in case-studies)*.
 - [Harness Engineering](harness-engineering.md) — the component-level anatomy of an agent
   harness (the program agents run inside): core loop, tools, memory, patterns, trade-offs.
 - [Agentic Autonomy Levels](agentic-autonomy-levels.md) — autonomy on two axes (agency ×

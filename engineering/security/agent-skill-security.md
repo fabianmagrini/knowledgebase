@@ -19,8 +19,9 @@ related:
   - standards/agent-interop-protocols.md
   - engineering/ai-native/activity-metrics-obsolete.md
   - engineering/architecture/llm-platform-engineering.md
+  - case-studies/uber-agent-skills-platform.md
 source: "https://generativeprogrammer.com/p/10-open-source-projects-for-securing"
-updated: 2026-08-08
+updated: 2026-12-05
 ---
 
 # Securing AI Agent Skills
