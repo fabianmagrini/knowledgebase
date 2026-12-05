@@ -39,7 +39,8 @@ related:
   - leadership/learning-culture-ai-agents.md
   - product/modelling-business-impact.md
   - reading/preceptorship-for-early-career-engineers.md
-updated: 2026-11-28
+  - leadership/conflict-resolution-for-engineering-managers.md
+updated: 2026-12-05
 ---
 
 # Engineering Leadership — Overview
@@ -108,6 +109,11 @@ how to set direction and make good decisions with other people.
 - [Coach and Judge](coach-and-judge.md) — the other side of that: coaching has a range, and five
   observable signals that a manager has stayed inside it too long — including their own hedging
   language. Distinguishes the maverick (difficult and moving) from the stalled case.
+- [Conflict Resolution for Engineering Managers](conflict-resolution-for-engineering-managers.md)
+  — disputes between other people: five categories whose value is that each needs a different
+  response (structural conflict needs incentives changed, conduct needs HR, not mediation), the
+  manager-as-arbiter bottleneck answered by ownership zones, and a recurring argument as the sign
+  it was miscategorised.
 - [Managed Disruption](managed-disruption.md) — introducing change into delivery safely and
   deliberately.
 - [Landing the Plane](landing-the-plane.md) — the counterweight to managed disruption: the phase

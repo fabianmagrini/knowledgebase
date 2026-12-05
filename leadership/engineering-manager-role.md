@@ -21,8 +21,9 @@ related:
   - leadership/landing-the-plane.md
   - leadership/coach-and-judge.md
   - leadership/protecting-mavericks.md
+  - leadership/conflict-resolution-for-engineering-managers.md
 source: "https://softwareleads.substack.com/p/the-four-pillars-of-engineering-management; https://softwareleads.substack.com/p/engineering-leaders-day-to-day-activities"
-updated: 2026-07-26
+updated: 2026-12-05
 ---
 
 # The Engineering Manager Role

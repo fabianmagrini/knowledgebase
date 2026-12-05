@@ -15,8 +15,9 @@ related:
   - leadership/engineering-leadership-overview.md
   - sre/heroic-saves-are-near-misses.md
   - concepts/control-and-complexity.md
+  - leadership/conflict-resolution-for-engineering-managers.md
 source: "https://dev.jimgrey.net/2026/08/19/coach-and-judge/"
-updated: 2026-08-30
+updated: 2026-12-05
 ---
 
 # Coach and Judge

@@ -9,8 +9,9 @@ level: intermediate
 related:
   - leadership/managing-sideways.md
   - leadership/decision-facilitation.md
+  - leadership/conflict-resolution-for-engineering-managers.md
 source: "https://wangcong.org/2026-06-30-why-i-stopped-arguing-with-people.html"
-updated: 2026-07-11
+updated: 2026-12-05
 ---
 
 # Why Arguing to Win Fails

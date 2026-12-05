@@ -4,7 +4,7 @@ title: Leadership
 description: "Notes on senior-engineer leadership, communication, decision governance, and the culture that lets teams learn and absorb change."
 tags: [meta, leadership, culture, communication]
 status: complete
-updated: 2026-06-20
+updated: 2026-12-05
 ---
 
 # Leadership
@@ -48,6 +48,7 @@ Grouped to match the sections of the [Overview](engineering-leadership-overview.
 - [Staying Technical as a Manager](staying-technical-as-a-manager.md)
 - [Protecting Mavericks](protecting-mavericks.md)
 - [Coach and Judge](coach-and-judge.md)
+- [Conflict Resolution for Engineering Managers](conflict-resolution-for-engineering-managers.md)
 - [Managing Sideways](managing-sideways.md)
 - [Managed Disruption](managed-disruption.md)
 - [Scaling an Engineering Organisation (20/50/200)](scaling-engineering-org.md)
