@@ -14,8 +14,8 @@ related:
   - reading/llm-maintained-wiki.md
   - standards/agent-interop-protocols.md
   - case-studies/netflix-ontology-driven-observability.md
-source: "https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/"
-updated: 2026-11-28
+source: "https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/; https://ben.balter.com/2026/10/26/documentation-quality-is-ai-quality/"
+updated: 2026-12-05
 ---
 
 # Open Knowledge Format (OKF)
@@ -96,6 +96,43 @@ Cloud's Knowledge Catalog now ingests OKF and serves it to agents.
 > Andrej Karpathy's point, cited in support: LLMs "don't get bored, don't forget to update a
 > cross-reference, and can touch 15 files in one pass" — they are good at exactly the bookkeeping
 > that makes humans abandon wikis.
+
+## Why structure, not formatting
+
+OKF asserts that markdown is the right carrier for knowledge. [Ben Balter](https://ben.balter.com/2026/10/26/documentation-quality-is-ai-quality/)
+(October 2026) supplies the mechanism behind that choice, and it applies even to documents that
+will never become OKF bundles — policies, specs and handbooks that stay in Word.
+
+**"Markup is a contract; formatting is a costume."** A bold, enlarged line looks like a heading to
+a sighted reader and is an ordinary paragraph to a screen reader or a model. Because AI search
+tools usually **chunk documents at headings**, a fake heading either merges two sections into one
+blob or splits one section in two. His demonstration: the same vacation policy written with real
+Word styles converts to `## Vacation policy` and a numbered list; written with hand formatting it
+converts to a bold line and escaped `1\.` paragraphs. A three-column table run through macOS
+`textutil` became twelve lines with nothing tying a value to its column.
+
+**"No converter can recover structure the author never declared."** So native Word support in an
+AI tool does not fix it — the missing structure is in the file, not the tool. The consequence worth
+keeping: **accessibility and AI-readability are the same requirement.** A screen reader and a model
+need the same declared headings, lists and table semantics, so a document that passes one passes
+the other.
+
+Two practices follow:
+
+- **The 10-second test.** Open the Word Navigation Pane or the Google Docs outline. If it is empty,
+  the document has no structure a model can use. A check anyone can run, which OKF's own tooling
+  does not offer for documents outside a bundle.
+- **Markdown as source, `.docx` as build output.** Convert legacy documents once, check the result,
+  treat that copy as canonical, and generate `.docx` only when someone needs one — disposable, like
+  any build artefact. The same move as
+  [Uber compiling `SKILL.md` from a `spec.md`](../case-studies/uber-agent-skills-platform.md): one
+  durable source, derived formats regenerated.
+
+> **Provenance and limits.** Balter's post promotes his book (*Open and Async*) and two free
+> converters he maintains (word2md, md2word). He states the limits himself: the round trip drops
+> comments and accepts all tracked changes; merged cells, diagrams and complex layouts do not fit
+> markdown (keep Word, but use real styles); and his 33,621-byte vs 80-byte size comparison is
+> illustrative, inflated by fixed `.docx` overhead — and bytes are not tokens.
 
 ## Relation to adjacent ideas
 
