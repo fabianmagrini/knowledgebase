@@ -32,8 +32,9 @@ related:
   - sre/ai-sre-and-the-incident-path.md
   - engineering/ai-native/tdd-in-the-agent-loop.md
   - reading/durable-execution-for-agents.md
+  - reading/external-sandboxes-for-coding-agents.md
 source: "https://addyo.substack.com/p/agentic-autonomy-levels"
-updated: 2026-11-28
+updated: 2026-12-05
 ---
 
 # Agentic Autonomy Levels

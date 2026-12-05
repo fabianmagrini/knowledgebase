@@ -29,8 +29,9 @@ related:
   - case-studies/tano-eleven-x-pr-throughput.md
   - engineering/architecture/inference-serving-infrastructure.md
   - engineering/ai-native/long-running-agents.md
+  - reading/external-sandboxes-for-coding-agents.md
 source: "https://www.infoq.com/articles/evolutionary-architecture-pattern/"
-updated: 2026-11-21
+updated: 2026-12-05
 ---
 
 # The AI Gateway as a Governance Control Plane

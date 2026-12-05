@@ -20,6 +20,7 @@ related:
   - engineering/ai-native/activity-metrics-obsolete.md
   - engineering/architecture/llm-platform-engineering.md
   - case-studies/uber-agent-skills-platform.md
+  - reading/external-sandboxes-for-coding-agents.md
 source: "https://generativeprogrammer.com/p/10-open-source-projects-for-securing"
 updated: 2026-12-05
 ---
@@ -62,6 +63,11 @@ autonomy in [Agentic Autonomy Levels](../ai-native/agentic-autonomy-levels.md). 
 together: the gateway note argues *why* the control belongs at a seam; this one argues it is
 insufficient alone, because an allowed action performed by a process that can reach more than
 it should is still a breach.
+
+The Capability layer is worked out for a developer laptop in
+[External Sandboxes for Coding Agents](../../reading/external-sandboxes-for-coding-agents.md):
+mounted folders and a method-level allow-list proxy as the only exits, and credential
+replacement so the agent can use secrets it cannot read.
 
 ## Control points across the lifecycle
 

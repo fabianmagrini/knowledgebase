@@ -40,8 +40,9 @@ related:
   - reading/ultimate-self-extending-harness.md
   - reading/courses.md
   - case-studies/x-web-rewrite.md
+  - reading/external-sandboxes-for-coding-agents.md
 source: "https://diego-pacheco.blogspot.com/2026/05/harness-engineering.html"
-updated: 2026-11-12
+updated: 2026-12-05
 ---
 
 # Harness Engineering

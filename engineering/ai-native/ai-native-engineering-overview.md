@@ -82,6 +82,7 @@ related:
   - engineering/ai-native/dora-ai-capabilities.md
   - reading/durable-execution-for-agents.md
   - case-studies/uber-agent-skills-platform.md
+  - reading/external-sandboxes-for-coding-agents.md
 updated: 2026-12-05
 ---
 
@@ -245,6 +246,10 @@ A map of the notes on building software with AI agents. They answer different qu
   disciplines in production at 5,000+ skills: ablation (with vs without the skill), a 5/80/15 eval
   mix graded on trajectory, clean-room evals, agents filing their own papercuts, skills compiled
   from a spec per model, and cost per invocation *(in case-studies)*.
+- [External Sandboxes for Coding Agents](../../reading/external-sandboxes-for-coding-agents.md) —
+  containment that does not depend on model judgment: commands run in a VM with folder mounts and
+  an allow-list proxy as the only exits, credential replacement, and fail-closed tool routing
+  *(in reading)*.
 - [Harness Engineering](harness-engineering.md) — the component-level anatomy of an agent
   harness (the program agents run inside): core loop, tools, memory, patterns, trade-offs.
 - [Agentic Autonomy Levels](agentic-autonomy-levels.md) — autonomy on two axes (agency ×

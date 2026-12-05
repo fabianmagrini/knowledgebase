@@ -14,6 +14,7 @@ related:
   - engineering/security/agent-skill-security.md
   - engineering/ai-native/linters-over-ai-review.md
   - engineering/ai-native/activity-metrics-obsolete.md
+  - reading/external-sandboxes-for-coding-agents.md
 source: "https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/"
 updated: 2026-12-05
 ---
