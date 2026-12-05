@@ -20,8 +20,8 @@ related:
   - engineering/ai-native/agentic-sdlc-maturity-model.md
   - product/modelling-business-impact.md
   - concepts/positive-friction.md
-source: "Eliyahu M. Goldratt — The Goal (1984) and Theory of Constraints (1990)"
-updated: 2026-11-21
+source: "Eliyahu M. Goldratt — The Goal (1984) and Theory of Constraints (1990); https://cate.blog/2026/11/17/seeing-the-bottlenecks-in-the-software-factory/"
+updated: 2026-12-05
 ---
 
 # Theory of Constraints
@@ -103,6 +103,44 @@ testing, integration, and the human judgement needed to keep change safe.**
 The practical takeaway: when you adopt AI to remove the coding constraint, **find
 the new constraint before celebrating.** Throughput is set by wherever the work
 now queues, not by how much code you can generate.
+
+### A worked sequence
+
+Step 5 — *the constraint always moves* — is easy to state and rarely shown. [Cate
+Huston](https://cate.blog/2026/11/17/seeing-the-bottlenecks-in-the-software-factory/) (November 2026)
+shows it in a small team's "software factory" shipping about 2 PRs an hour, roughly 50 a day. Her
+framing: *"If software development used to be like carrying buckets of water, now it's more like a
+river."* Three constraints, each fixed and then replaced:
+
+| Constraint | Symptom | Fix |
+|---|---|---|
+| **Stuck at 80%** | Nearly-done work stalls near completion | A standing habit of pushing almost-finished items through; tidying the board and clearing the "ready" column so stalls become visible |
+| **Too big to move** | Large features do not fit the orchestrator's flow | A **"needs spec"** column: a spec with wireframes for human review, a feature flag, slicing for orchestration, a rollout checklist — and a dedicated **"product-owner Claude"**, a pinned chat separate from the orchestrator that holds the whole feature's context, answers status queries and brings back clear asks |
+| **Out of sight** | At volume, nobody knows what is where or who is blocking | Two views: *Mine* (priorities, plus questions for her as **tappable options** the orchestrator acts on at its next check-in) and *the team's* (questions grouped by who must answer, refreshed three times a day, with **fulfilled requests counted** because people *"fixate on the thing they want that we haven't built (yet)"*) |
+
+And the next one, unsolved by her own account: *"I dispatched too many epics."* How many epics
+can be in flight at once is a **WIP limit** — subordination to the constraint, the classic remedy,
+rediscovered from scratch.
+
+Two things the sequence adds to the section above:
+
+- **The constraint ends up being one person's attention.** The last two fixes are not about code,
+  review or tests. They are interfaces for routing decisions to the one person who has to make
+  them: batched questions, multiple-choice answers, a view per person. That goes one step past
+  "review, testing, integration": **the human's decision bandwidth becomes the stage everything
+  else is subordinated to**, and elevating it means designing how decisions reach them, not
+  adding reviewers.
+- **An agent that holds context, separate from the one that does work.** The product-owner agent
+  does not build anything. It is the human's interface to one body of in-flight work, which
+  separates *holding a feature's context* from *orchestrating its tasks*. She notes the more
+  expensive model earns its keep in that role, which is a cost-placement decision as much as an
+  architectural one.
+
+> **Provenance.** One practitioner's account of one small team, with PR counts (and November on
+> track to double September–October) as the only figures — throughput, not outcomes. She describes
+> the system as *"still settling"*, does not run it full-time, and notes the flow is
+> non-deterministic: some work stalls for no visible reason. The post also promotes her course,
+> book and coaching.
 
 ## Two faces of one principle
 
