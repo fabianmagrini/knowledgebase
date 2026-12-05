@@ -20,6 +20,7 @@ related:
   - engineering/ai-native/agentic-sdlc-maturity-model.md
   - product/modelling-business-impact.md
   - concepts/positive-friction.md
+  - case-studies/ramp-inspect-agent-platform.md
 source: "Eliyahu M. Goldratt — The Goal (1984) and Theory of Constraints (1990); https://cate.blog/2026/11/17/seeing-the-bottlenecks-in-the-software-factory/"
 updated: 2026-12-05
 ---

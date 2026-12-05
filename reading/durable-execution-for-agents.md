@@ -16,8 +16,9 @@ related:
   - reading/reactive-reducer-orchestration.md
   - engineering/ai-native/agentic-sdlc.md
   - case-studies/netflix-ontology-driven-observability.md
+  - case-studies/ramp-inspect-agent-platform.md
 source: "https://martinfowler.com/articles/durable-execution-agents.html"
-updated: 2026-11-28
+updated: 2026-12-05
 ---
 
 # Long-Horizon Agents and Durable Execution

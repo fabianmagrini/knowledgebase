@@ -40,8 +40,9 @@ related:
   - case-studies/tano-eleven-x-pr-throughput.md
   - engineering/ai-native/agentic-ai-strategy-frameworks.md
   - concepts/positive-friction.md
+  - case-studies/ramp-inspect-agent-platform.md
 source: "https://stackoverflow.blog/2026/05/12/you-shipped-it-fast-but-did-you-ship-it-right/"
-updated: 2026-11-21
+updated: 2026-12-05
 ---
 
 # Change Absorption Capacity (CATS)

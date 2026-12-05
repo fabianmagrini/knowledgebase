@@ -17,8 +17,9 @@ related:
   - engineering/ai-native/dark-factories-examined.md
   - engineering/ai-native/linters-over-ai-review.md
   - engineering/ai-native/review-replacement.md
+  - case-studies/ramp-inspect-agent-platform.md
 source: "https://rewind.com/blog/ai-approve-pull-requests-safely/"
-updated: 2026-08-08
+updated: 2026-12-05
 ---
 
 # Rewind's AI PR Approval Under Compliance

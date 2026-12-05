@@ -35,8 +35,9 @@ related:
   - case-studies/tano-eleven-x-pr-throughput.md
   - engineering/ai-native/long-running-agents.md
   - reading/preceptorship-for-early-career-engineers.md
+  - case-studies/ramp-inspect-agent-platform.md
 source: "https://addyo.substack.com/p/the-code-nobody-reads; https://alifeengineered.substack.com/p/on-the-death-of-amazons-writing-culture"
-updated: 2026-11-28
+updated: 2026-12-05
 ---
 
 # Accountability for Unread Code

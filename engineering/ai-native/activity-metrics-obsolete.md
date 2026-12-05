@@ -190,6 +190,10 @@ change, this is features shipped **at constant quality** — but the disagreemen
 visible, because the second version is the one a team with high standards will recognise and the
 first is the one that gets quoted at them.
 
+A company-level data point on the same side: Ramp reports engineers committing **6× as much code**
+while **product releases stayed flat** and AI spend rose — see
+[Ramp's Inspect Agent Platform](../../case-studies/ramp-inspect-agent-platform.md#the-number-that-matters-6-the-code-flat-releases).
+
 ### Culture sets the baseline, which confounds every PR count
 
 Gitar's tiers across hundreds of customers: regular teams at **~5 PRs/dev/week**, "AI-native"
