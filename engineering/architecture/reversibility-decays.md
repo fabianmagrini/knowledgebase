@@ -25,8 +25,8 @@ related:
   - engineering/architecture/functional-core-imperative-shell.md
   - engineering/ai-native/review-replacement.md
   - concepts/positive-friction.md
-source: "https://fffej.substack.com/p/two-way-doors-sometimes-lock-behind"
-updated: 2026-11-21
+source: "https://fffej.substack.com/p/two-way-doors-sometimes-lock-behind; https://www.theengineeringmanager.com/growth/one-way-and-two-way-doors/"
+updated: 2026-12-05
 ---
 
 # Reversibility Decays
@@ -120,6 +120,49 @@ toward one faster, because it invites more surface to be built against it.
 That last point is what keeps this from being an argument for permanent hedging. The claim is
 not that every door should stay open — it is that **which doors are still open should be a
 known fact rather than an assumption inherited from a decision record nobody has re-read.**
+
+## The opposite error: one-way-dooring everything
+
+Everything above is about classifying a door as two-way when it is locking. [James
+Stanier](https://www.theengineeringmanager.com/growth/one-way-and-two-way-doors/) (November 2026) is
+mostly concerned with the other way to get it wrong: **treating too many decisions as one-way
+doors**. It was Bezos's own warning in the 2015 letter that introduced the framing — growing
+companies drift toward applying the heavyweight process to everything.
+
+His symptoms are concrete: a $99 course needing two months of sign-off, code sitting in review for
+weeks over style. Accumulated, they produce a **permission culture** — built from precedent rather
+than anyone's decree, until people stop proposing changes and wait for senior sign-off. The cost
+argument is Buffett's (2009 letter): he would *"rather suffer the visible costs of a few bad
+decisions than incur the many invisible costs"* of slowness.
+
+That asymmetry is the useful part. **A bad fast decision is visible; slowness is not.** So an
+organisation that learns from its visible mistakes will keep adding sign-off, and over-classification
+is the default drift unless something pushes back. This note's failure and Stanier's run in
+opposite directions for the same reason: the cost that would correct the classification is the one
+nobody sees at the time.
+
+Two further points:
+
+- **Reversibility depends on vantage point.** A decision can be two-way for the team making it and
+  one-way for the organisation, because what matters is the **cost of reversal to whoever bears
+  it**, not whether it is technically reversible. That is a second way a classification can be
+  wrong, separate from decay: wrong for someone else from the start, rather than wrong later.
+- **Practices aimed at over-classification**, which pair with the under-classification practices
+  above:
+  - a **turnaround target for escalated decisions** (he suggests 24 hours), with leadership held to it;
+  - **label your own requests** — *"This is a two-way door, and here's how we reverse it"*;
+  - when blocked, **ask the other party to name the specific one-way door**. A real one can be
+    named; a reflexive one usually cannot;
+  - decision logs beyond ADRs — rollout cohorts, backlog priorities — and a periodic review of your
+    last five consequential decisions to check for misclassification in either direction.
+
+Read together: recording *why* a door is two-way guards against discovering it locked;
+naming *which* door is one-way guards against locking doors that never needed it.
+
+> **Provenance.** A practitioner essay — anecdote plus shareholder letters (Bezos 2015 and 2016,
+> Jassy 2021, Buffett 2009) — with no test of whether the framework improves outcomes, and no
+> criteria for borderline cases. Also carries Bezos's *decide with about 70% of the information*
+> rule, from the 2016 letter.
 
 ## Relationship to other notes
 
