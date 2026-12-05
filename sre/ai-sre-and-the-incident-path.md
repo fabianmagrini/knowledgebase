@@ -26,8 +26,8 @@ related:
   - engineering/architecture/agents-as-distributed-systems.md
   - engineering/ai-native/agentic-ai-strategy-frameworks.md
   - case-studies/netflix-ontology-driven-observability.md
-source: "https://newsletter.pragmaticengineer.com/p/ai-sre"
-updated: 2026-11-28
+source: "https://newsletter.pragmaticengineer.com/p/ai-sre; https://claude.com/resources/articles/the-ai-native-sdlc-playbook"
+updated: 2026-12-05
 ---
 
 # AI SRE and the Incident Path
@@ -90,6 +90,35 @@ the agent is trusted to narrow the problem and not to change production. Code re
 approaches differ by vendor — incident.io passes context to an existing coding agent, Rootly
 describes autonomous merging after verification as the direction — so the boundary is where the
 disagreement sits.
+
+### Autonomy set by the size of the signal
+
+The pipeline starts at *Trigger* and leaves open what fires it. Anthropic's [AI-native SDLC
+playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) (August 2026) gives a
+concrete answer for its *Maintain* stage: **statistical process control**. Detection is
+deterministic — a rolling mean and standard deviation per metric, plus Western Electric rules for
+runs and trends — and the agent's permitted response **rises with the deviation**:
+
+| Deviation | Agent response |
+|---|---|
+| **1σ** | Log it |
+| **2σ** | Diagnose, read-only |
+| **3σ** | Propose a PR or run a pre-approved runbook |
+
+Two things follow. First, **the model never decides whether something is anomalous** — arithmetic
+does — which is the requirement in
+[Data Readiness for Agents](../engineering/architecture/data-readiness-for-agents.md) that a
+trigger sit outside the model's own confidence, met with a fifty-year-old manufacturing technique.
+Second, it draws the autonomy boundary differently from the pipeline above. There the line is
+fixed at hand-off; here it is **graded by evidence strength**, so the agent earns more latitude
+exactly when the signal is least ambiguous. Even at 3σ the action is a proposal or a runbook
+someone already approved, consistent with the playbook's governing rule that *"the agent may act
+up to the production gate and cannot pass it."*
+
+> **Provenance.** Vendor-authored guidance (Anthropic, promoting its own products), with the
+> thresholds offered as a template rather than a measured result. Note also that σ-bands assume a
+> roughly stable baseline; a metric with strong seasonality or a deploy-driven step change will
+> fire them for reasons that are not incidents.
 
 ## Self-confirmation, and the fix that is this repo's principle in a new setting
 

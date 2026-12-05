@@ -5,7 +5,7 @@ description: "How agents reshape the SDLC once implementation is cheap: the phas
 tags: [ai-engineering, architecture, ci-cd, agentic-workflows]
 topic: engineering/ai-native
 status: notes
-updated: 2026-11-28
+updated: 2026-12-05
 related:
   - engineering/ai-native/ai-sdlc-terminology.md
   - engineering/ai-native/ai-factory.md
@@ -35,7 +35,7 @@ related:
   - reading/factory-engineers.md
   - engineering/ai-native/long-running-agents.md
   - reading/durable-execution-for-agents.md
-source: "https://gist.github.com/fabianmagrini/4862954cd301634ab4bfd595c00ea52c"
+source: "https://gist.github.com/fabianmagrini/4862954cd301634ab4bfd595c00ea52c; https://claude.com/resources/articles/the-ai-native-sdlc-playbook"
 ---
 
 # The Agentic SDLC
@@ -128,6 +128,17 @@ Evaluation datasets
 ```
 
 Prompt changes, evaluation threshold updates, and model upgrades are change management events — not informal tweaks.
+
+**Chained, not just versioned.** Anthropic's
+[AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) turns
+these into a chain where **every stage commits an artifact the next stage reads**:
+`intent.md` → `spec.md` → `plan.md` → diff and tests → review findings → incident record. Two ends
+are added to the usual spec-centred picture — *intent* upstream of the spec (captured by
+brainstorming with a model, then human-reviewed) and the *incident record* downstream of the
+deploy — so git history becomes the audit trail from a production failure back to the intent that
+produced it. Vendor guidance, not evidence; it also offers three source-of-truth options (repo
+authoritative, legacy tracker authoritative, or linked) for organisations that cannot move
+planning into the repository.
 
 ## Context Development Lifecycle
 
