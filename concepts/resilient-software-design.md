@@ -31,7 +31,7 @@ related:
 source:
   - "https://www.ufried.com/blog/why_resilient_software_design_1/"
   - "https://www.ufried.com/blog/why_resilient_software_design_2/"
-updated: 2026-11-21
+updated: 2026-12-05
 ---
 
 # Resilient Software Design
@@ -42,7 +42,9 @@ timely manner, while offering a gracefully degraded service."** His argument acr
 this series is that resilience has shifted from optional to **mandatory**, and that
 developers can no longer delegate availability entirely to operations. These two
 posts make the *case* for resilient design; the concrete patterns (circuit
-breakers, bulkheads, timeouts, and the like) come later in the series.
+breakers, bulkheads, timeouts, and the like) come later in the series. Bulkheads and timeouts
+are worked through with sizing figures in
+[Latency Patterns](latency-patterns.md#budgets-timeouts-and-pools-the-operational-layer).
 
 ## Why resilience became mandatory
 

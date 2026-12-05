@@ -20,8 +20,8 @@ related:
   - case-studies/uber-mcp-gateway.md
   - engineering/ai-native/agentic-verification.md
   - engineering/architecture/inference-serving-infrastructure.md
-source: "https://generativeprogrammer.com/p/latency-patterns-for-faster-ai-applications"
-updated: 2026-11-15
+source: "https://generativeprogrammer.com/p/latency-patterns-for-faster-ai-applications; https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/"
+updated: 2026-12-05
 ---
 
 # Latency Patterns
@@ -97,6 +97,75 @@ whether it **"will amplify the tail or trade away quality, freshness, privacy, c
 correctness."** Freshness and correctness are the two that latency work tends to spend without
 noticing: caching, precomputation, optimistic update and speculative execution all buy speed
 with staleness or with a guess that may be wrong.
+
+## Budgets, timeouts and pools: the operational layer
+
+The nineteen patterns tell you *what* to change. They do not tell you how much latency each part
+of the path may spend, or how to size the timeouts, retries and pools around it. [Saranya
+Vedagiri](https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/) (Staff
+Engineer, eBay; QCon London 2026) supplies five mechanisms at that operational level.
+
+> **Provenance.** A practitioner talk drawing on eBay's scale (*"billions of calls"*). Every
+> number is offered as a starting point to tune against dashboards, and **no before/after
+> figures from eBay are reported**. Hedging, backoff and jitter are not discussed.
+
+**1. Per-hop latency budgets.** Treat the latency target as a route plan and give each hop an
+explicit share. Her example:
+
+| Hop | Budget |
+|---|---|
+| Edge (TLS, initial routing) | 10 ms |
+| Gateway (auth, throttling) | 5 ms |
+| Application logic | 30 ms |
+| Data access | (not stated) |
+| **Buffer** | **10–15 ms** |
+
+The budget does two jobs: it forces prioritisation (a nice-to-have does not get 100 ms) and it
+gives product, engineering and QA one number to align on. Its sharpest consequence is
+architectural. Every service boundary is a hop that spends budget, so *"removing one hop saves a
+lot of time than actually rewriting thousands of code"*. That makes a fine-grained microservice
+split a latency cost as well as an operational one. The *concurrency budget* above caps fan-out;
+a latency budget caps time, and the two are different instruments.
+
+**2. Size retry timeouts to normal latency, not to failure.** Timeouts that grow (500 ms, then
+1,000 ms) guarantee the request misses its budget. If a Redis lookup usually takes ~5 ms, time it
+out at 8–10 ms and retry early; the retry may land on a healthier pod. Retry **only idempotent
+calls**, with a capped count. This is a sequential cousin of hedging: it targets the same slow
+tail, but waits for the timeout instead of sending duplicates up front, so it spends less
+capacity. The trade-offs table above applies all the same — under overload, early retries add load
+exactly when the downstream can least absorb it.
+
+**3. A pool per downstream, sized by formula.** One shared thread pool across a request lets one
+slow dependency starve every request — the **bulkhead** pattern, here with figures:
+
+- **CPU-bound** work (encryption, image processing, rules validation): start near core count.
+- **I/O-bound** work: cores × (1 + wait time ÷ service time) — e.g. 8 × (1 + 80/20) ≈ **40** threads.
+- **Little's Law** for expected concurrency: 50 ms × 500 rps ≈ **25 in flight, before retries**.
+- Set the queue size and the rejection policy deliberately — reject, or drop low-priority work.
+
+Dashboards per pool should show active threads, queue depth, completed tasks and rejection rate.
+The *before retries* qualifier matters: retries multiply in-flight concurrency, which is how a
+retry policy turns into pool exhaustion.
+
+**4. Data classification decides what may be cached.** Coordinated with InfoSec:
+
+| Class | Example | Caching |
+|---|---|---|
+| Public | Listing details | Safe |
+| Internal | UUIDs, item IDs | Check whether they should be exposed |
+| Confidential | Name, address, phone | Encrypt or tokenise, and budget for decryption on read |
+| Classified | SSN, passport numbers | *"A strict no"* |
+
+This makes concrete the *privacy* item in the closing test above. Caching sensitive data does not
+just risk exposure; once you encrypt it, the cache hit is no longer free.
+
+**5. A green fleet percentile can hide one client's tail.** Her team's dashboards were green at
+p95 while a low-volume client saw roughly **1% timeouts** — for checkout, every one a failed
+transaction. A fleet-wide percentile is dominated by the highest-volume callers, so a small
+client's tail barely moves it. *Percentiles, not averages* (held in
+[Performance Testing Strategy](../engineering/practices/performance-testing-strategy.md)) is
+necessary but not sufficient: the percentile also has to be taken **per client or per journey**,
+or a whole consumer's experience disappears into the aggregate.
 
 ## A note on this source
 
