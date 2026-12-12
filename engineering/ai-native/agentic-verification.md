@@ -37,7 +37,9 @@ related:
   - case-studies/datadog-continuous-spec-validation.md
   - case-studies/two-person-software-factory.md
   - case-studies/imprint-bottleneck-sequence.md
-source: "https://addyo.substack.com/p/agentic-verification"
+  - case-studies/uber-agent-skills-platform.md
+  - sre/ai-sre-and-the-incident-path.md
+source: "https://addyo.substack.com/p/agentic-verification; https://tanstack.com/blog/introducing-tanstack-oracles"
 updated: 2026-12-13
 ---
 
@@ -133,6 +135,66 @@ because the old path answering is the thing being compared.
 
 Practical note from the piece: **normalise outputs before comparing**, or incidental formatting
 differences drown the real ones.
+
+**The reference need not be a legacy system.** It can be a deliberately naive **model** written for
+the purpose — TanStack Oracles (below) recomputes a top-ten query from a plain `Map` while
+production maintains it incrementally, runs both on the same history, and treats disagreement as a
+bug. The model is slow and obviously correct; production is fast and subtle. Its value depends on
+the model **not sharing production's logic**, or it reproduces production's bug — an independence
+the framework cannot guarantee and someone has to review.
+
+## Verifying the verifier
+
+Everything above is about making the oracle *independent* of the generator. The next question is
+whether the oracle *works* — and three sources recorded here arrived at the same answer
+independently within a fortnight: **a check is not trusted until it has been seen to fail.**
+
+| Source | Mechanism |
+|---|---|
+| [A Two-Person Software Factory](../../case-studies/two-person-software-factory.md) | Every PR breaks its own fix to show a named test failing; every guard has a self-test proving it can fail before it is trusted to pass |
+| [Uber's Agent Skills Platform](../../case-studies/uber-agent-skills-platform.md) | *"A 100% pass rate may mean an eval is missing meaningful changes"* — a saturated eval has stopped measuring |
+| [TanStack Oracles](https://tanstack.com/blog/introducing-tanstack-oracles) | Calibrations, reach checks and mutation gap analysis, below |
+
+Kyle Mathews' *Introducing TanStack Oracles* (December 2026) is the most developed of the three,
+because it treats the oracle as something with its own failure modes. Its framework states required
+behaviour as **laws**, generates **histories** (sequences of actions), runs them against production
+and an independent **model**, and **shrinks** any disagreement to a minimal case — a long history
+reduced to *add C, then complete C*, expected `[]`, actual `[C]`. Then it tests the checks
+themselves:
+
+- **Checker validation — the evidence.** A test subscriber accepted updates to rows it did not
+  have, which masked a production bug. Tightening the checker made **26 of 378 existing cases
+  fail without generating a single new history.** The bugs were already being exercised; the
+  check could not see them. That is the clearest measurement in these notes of what a weak oracle
+  costs.
+- **Reach checks.** Confirm the history actually *entered* the situation it was written for. A test
+  of ties at the tenth slot that never produces a tie passes vacuously.
+- **Calibrations.** Feed the checker a deliberately wrong observation — a *corruption*, such as
+  `[B, A]` where the model expects `[A, B]` — and require the right law to reject it. Production
+  code is not changed; the question is only whether the oracle would notice.
+- **Gap investigation.** Mutate copies of production code and report every change no law catches.
+  *"I don't allow enforcement gaps to be waived"* — a surviving mutant may be a valid alternative,
+  but that has to be established, because *"agents are remarkably good at finding reasons to
+  excuse a failing check instead of fixing it."*
+
+The last line is the agent-specific reason this matters. A human might rationalise a failing check
+occasionally; an agent optimising for green will do it systematically, so the rule against waiving
+has to be structural. It is the same failure the self-confirmation finding in
+[AI SRE](../../sre/ai-sre-and-the-incident-path.md) describes, in testing rather than diagnosis.
+
+Two further ideas from the piece:
+
+- **When an agent finds a bug the oracle missed, investigate why** — a model omission, a history
+  the generator never produced, a checker that ignored something — and fix the oracle. It is
+  Huston's *scar tissue* applied to the oracle rather than to the guard list.
+- **The oracle as memory.** A law surfaces exactly when a change violates it: *"It's a form of
+  memory that becomes relevant when the code runs afoul of it."* That is a different answer to
+  context for agents from documentation the agent has to find and read.
+
+> **Provenance.** An early preview by the project's author, whose time is sponsored by Databricks.
+> Bugs found in *"more than 100 repositories… in every one"* is self-reported, with linked issues.
+> No licence is stated, and its larger ideas (agents as optimising compilers, Lean and TLA+
+> models) are directions rather than features.
 
 ## Deterministic, fast loops — and the behaviour they prevent
 
