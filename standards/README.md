@@ -4,7 +4,7 @@ title: Standards
 description: "Notes on specifications, protocols, and formats — external standards worth referencing and adopting, as distinct from the practices we follow (engineering/practices) or the tools we use (tools)."
 tags: [meta]
 status: complete
-updated: 2026-06-14
+updated: 2026-12-13
 ---
 
 # Standards
@@ -23,3 +23,8 @@ adopting, as distinct from the practices we follow (`engineering/practices`) or 
   and Agent Skills in the repo, OTel GenAI for tracing, ACP for IDEs), the argument that these
   are independent contracts rather than one standard, and the incremental adoption order
   *(a September 2026 snapshot — the boundaries will outlast the spec names)*
+- [FINOS CALM (Architecture as Code)](finos-calm.md) — system topology and compliance controls as
+  JSON validated in CI: nodes, relationships, flows and controls; central patterns as schemas teams'
+  architectures must satisfy; an agent loop that fails on a missing or weakened control; and the
+  gap that a declared model is not an observed one *(one advocacy-leaning article; a maturing
+  ecosystem)*

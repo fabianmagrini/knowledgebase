@@ -5,7 +5,7 @@ description: "four-level architecture diagramming with PlantUML and Structurizr 
 tags: [architecture, system-design, documentation]
 topic: engineering/architecture
 status: notes
-updated: 2026-06-13
+updated: 2026-12-13
 related:
   - engineering/ai-native/agentic-sdlc.md
   - engineering/practices/engineering-playbook.md
@@ -13,6 +13,7 @@ related:
   - engineering/architecture/agile-design-decisions.md
   - engineering/architecture/adr.md
   - engineering/architecture/design-docs.md
+  - standards/finos-calm.md
 source: "https://gist.github.com/fabianmagrini/caa685a8f63028f17da6feed7a848114"
 ---
 

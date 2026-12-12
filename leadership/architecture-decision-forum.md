@@ -16,8 +16,9 @@ related:
   - engineering/architecture/design-systems-ai-control-plane.md
   - engineering/ai-native/ai-augmented-engineering-team.md
   - leadership/senior-ic-role.md
+  - standards/finos-calm.md
 source: "https://gist.github.com/fabianmagrini/15ea9a5d1d053a42b1d22ab788290e91"
-updated: 2026-06-15
+updated: 2026-12-13
 ---
 
 # Architecture Decision Forum

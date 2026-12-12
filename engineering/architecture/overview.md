@@ -43,7 +43,8 @@ related:
   - engineering/architecture/functional-core-imperative-shell.md
   - engineering/architecture/cell-based-architecture.md
   - engineering/architecture/inference-serving-infrastructure.md
-updated: 2026-11-15
+  - standards/finos-calm.md
+updated: 2026-12-13
 ---
 
 # Architecture — Overview
@@ -171,6 +172,10 @@ systems.
   that approach: a `fetch()` creates no module dependency, so coupling that exists only while the
   system runs needs call-graph diffing against traces. Structure is checkable statically;
   topology is not. Also the deterministic-scoring / interpretive-model split.
+- [FINOS CALM (Architecture as Code)](../../standards/finos-calm.md) — the third level: declared
+  system topology and compliance controls as validated JSON, with a review board's checklist
+  written as a schema pattern and agents failing CI on a missing control. The declared half only —
+  nothing native checks that the code matches the model *(in standards)*.
 
 ## The through-line
 

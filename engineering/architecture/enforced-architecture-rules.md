@@ -20,8 +20,9 @@ related:
   - engineering/architecture/runtime-architecture-verification.md
   - engineering/architecture/layered-architecture.md
   - engineering/architecture/functional-core-imperative-shell.md
+  - standards/finos-calm.md
 source: "https://nick-tune.me/blog/2026-08-13-enforced-application-architecture-for-agents-and-humans/"
-updated: 2026-10-26
+updated: 2026-12-13
 ---
 
 # Enforced Architecture Rules for Agents and Humans
