@@ -35,8 +35,9 @@ related:
   - product/predictability-vs-outcomes.md
   - case-studies/oracle-ai-agent-memory.md
   - case-studies/uber-agent-skills-platform.md
+  - case-studies/two-person-software-factory.md
 source: "https://bharatsharma.pro/articles/activity-based-engineering-metrics-are-obsolete; https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers"
-updated: 2026-12-05
+updated: 2026-12-13
 ---
 
 # Activity Metrics Under AI

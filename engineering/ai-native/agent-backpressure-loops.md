@@ -30,8 +30,9 @@ related:
   - engineering/ai-native/brownfield-agentic-engineering.md
   - engineering/ai-native/agentic-verification.md
   - languages-and-frameworks/rust-for-agentic-development.md
+  - case-studies/two-person-software-factory.md
 source: "https://generativeprogrammer.com/p/stop-babysitting-your-coding-agent"
-updated: 2026-10-18
+updated: 2026-12-13
 ---
 
 # Backpressure Loops for Coding Agents

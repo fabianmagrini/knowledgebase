@@ -27,8 +27,9 @@ related:
   - engineering/practices/change-absorption-capacity.md
   - engineering/ai-native/accountability-for-unread-code.md
   - concepts/theory-of-constraints.md
+  - case-studies/two-person-software-factory.md
 source: "https://newsletter.pragmaticengineer.com/p/why-ramp-built-inspect; https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
-updated: 2026-12-05
+updated: 2026-12-13
 ---
 
 # Ramp's Inspect Agent Platform

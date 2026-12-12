@@ -35,8 +35,9 @@ related:
   - case-studies/meta-forum-ai-native-build.md
   - case-studies/x-web-rewrite.md
   - case-studies/datadog-continuous-spec-validation.md
+  - case-studies/two-person-software-factory.md
 source: "https://addyo.substack.com/p/agentic-verification"
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Agentic Verification

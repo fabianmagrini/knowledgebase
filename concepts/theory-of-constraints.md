@@ -21,8 +21,9 @@ related:
   - product/modelling-business-impact.md
   - concepts/positive-friction.md
   - case-studies/ramp-inspect-agent-platform.md
+  - case-studies/two-person-software-factory.md
 source: "Eliyahu M. Goldratt — The Goal (1984) and Theory of Constraints (1990); https://cate.blog/2026/11/17/seeing-the-bottlenecks-in-the-software-factory/"
-updated: 2026-12-05
+updated: 2026-12-13
 ---
 
 # Theory of Constraints
@@ -142,6 +143,10 @@ Two things the sequence adds to the section above:
 > the system as *"still settling"*, does not run it full-time, and notes the flow is
 > non-deterministic: some work stalls for no visible reason. The post also promotes her course,
 > book and coaching.
+
+Her follow-up post measures what came next — epics open rising 35 → 76 in four months while
+resolution plateaued at ~15 a month — in
+[A Two-Person Software Factory](../case-studies/two-person-software-factory.md).
 
 ## Two faces of one principle
 

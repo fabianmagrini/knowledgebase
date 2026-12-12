@@ -41,8 +41,9 @@ related:
   - engineering/ai-native/agentic-ai-strategy-frameworks.md
   - concepts/positive-friction.md
   - case-studies/ramp-inspect-agent-platform.md
+  - case-studies/two-person-software-factory.md
 source: "https://stackoverflow.blog/2026/05/12/you-shipped-it-fast-but-did-you-ship-it-right/"
-updated: 2026-12-05
+updated: 2026-12-13
 ---
 
 # Change Absorption Capacity (CATS)
