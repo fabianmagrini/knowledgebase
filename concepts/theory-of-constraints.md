@@ -23,6 +23,7 @@ related:
   - case-studies/ramp-inspect-agent-platform.md
   - case-studies/two-person-software-factory.md
   - case-studies/imprint-bottleneck-sequence.md
+  - engineering/ai-native/ai-factory.md
 source: "Eliyahu M. Goldratt — The Goal (1984) and Theory of Constraints (1990); https://cate.blog/2026/11/17/seeing-the-bottlenecks-in-the-software-factory/"
 updated: 2026-12-13
 ---
@@ -159,7 +160,9 @@ bottleneck a year ago was development bandwidth, but that's not true today."* On
 review and validation have been worked through, **the constraint arrives at the judgement-heavy
 work no harness yet speeds up**. Three self-reported accounts are a convergence, not a proof —
 but it is the strongest pattern these sources jointly support, and it is what the step-5 prediction
-says should happen.
+says should happen. It also has a 50-year precedent: SDC's 1970s software factory delivered nine
+of ten projects on time and broke on the tenth, whose requirements were unfamiliar — see the
+history in [The AI Factory](../engineering/ai-native/ai-factory.md#the-term-is-from-1968-and-the-first-factories-have-a-lesson).
 
 ## Two faces of one principle
 

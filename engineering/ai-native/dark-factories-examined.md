@@ -27,8 +27,8 @@ related:
   - reading/courses.md
   - sre/ai-sre-and-the-incident-path.md
   - case-studies/tano-eleven-x-pr-throughput.md
-source: "https://kachar.dev/blog/the-lights-were-never-off"
-updated: 2026-11-08
+source: "https://kachar.dev/blog/the-lights-were-never-off; https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory"
+updated: 2026-12-13
 ---
 
 # Dark Factories Examined
@@ -109,6 +109,23 @@ Vella & Blincoe's productivity-experience decoupling, where 84% reported gains w
 experience worsened. Both say the same uncomfortable thing: **the practitioner's sense of
 their own throughput is not a measurement**, which undercuts most published accounts of
 AI-assisted productivity — including several in these notes.
+
+### A reported failure
+
+The accounts above are of success, self-reported. One practitioner has reported the opposite. Dex
+Horthy (who coined *context engineering*) spent much of a year building a dark factory that, as
+[relayed by Gergely Orosz](https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory), *"had worked for a few
+months until the codebase got so complex that it could no longer be understood and bugs could not
+be fixed. So he threw it away."*
+
+That is the failure [Comprehension as an Architectural
+Characteristic](../architecture/comprehension-as-architecture.md) predicts: a system nobody reads
+works until the first problem that requires understanding it. His distinction is the useful part —
+**"in the micro, you can have many loops that are 'dark'"** (a review agent sending a problem back
+to a builder agent needs no human), but not the whole factory: *"the lights are on in a factory."*
+And the rule he applies to specs as much as code: *"slop in, slop out. If you outsource your
+thinking, you're going to get garbage."* One second-hand account, not a study — but it is the only
+recorded attempt at the full version in these notes, and it failed in the way the cluster expects.
 
 ## Two defences worth naming
 

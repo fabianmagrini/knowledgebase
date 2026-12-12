@@ -29,8 +29,9 @@ related:
   - product/modelling-business-impact.md
   - engineering/ai-native/agentic-verification.md
   - reading/preceptorship-for-early-career-engineers.md
+  - engineering/ai-native/ai-factory.md
 source: "https://www.infoq.com/articles/system-comprehension-evolutionary-architecture/"
-updated: 2026-11-28
+updated: 2026-12-13
 ---
 
 # Comprehension as an Architectural Characteristic

@@ -17,7 +17,9 @@ related:
   - engineering/ai-native/light-and-dark-factories.md
   - case-studies/openai-agent-first-harness.md
   - case-studies/uber-mcp-gateway.md
-updated: 2026-07-03
+  - concepts/theory-of-constraints.md
+  - engineering/architecture/comprehension-as-architecture.md
+updated: 2026-12-13
 ---
 
 # The AI Factory
@@ -43,6 +45,43 @@ Requirements → Product Engineer → AI Factory → Production Software
 
 The factory contains dozens — eventually hundreds — of specialist agents working
 together, each with defined inputs, outputs, quality gates, and ownership.
+
+### The term is from 1968, and the first factories have a lesson
+
+"Software factory" is not new. [Gergely Orosz](https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory) (December
+2026) traces it back, drawing on Michael Cusumano's research on factory concepts in software:
+
+- **1968.** Bob Bemer at General Electric coins it — an environment whose tools support
+  construction, checkout and use, and which *"has measures and controls for productivity and
+  quality."* The same year, McIlroy proposes mass-produced software modules at the NATO conference.
+- **Hitachi, 1970s: the gains came from standardisation and training, not tooling.** After
+  standardising design methods and training programmers and managers, late projects fell from
+  **74% (1970) to 7% (1974)** — *"all without much focus on automation."* Hitachi then invested in
+  tools for design, documentation and production control, and between 1976 and 1985 late projects
+  **hovered at 13–19%** — never again as good as 1974.
+- **SDC, 1976–78: it worked on familiar work and broke on unfamiliar work.** System Development
+  Corporation's "Software Factory" — integrated tools, standard procedures, and a matrix
+  organisation separating design from programming — took ten projects, and **nine finished on
+  time**. The tenth, for the Los Angeles Police Department, arrived with requirements the engineers
+  had no domain knowledge of; requirements analysis alone took two years, by which time the
+  factory's hardware was outdated. SDC *"reverted to its former job-shop structure and created a
+  dedicated project team of the best people available"* — and future projects stayed that way.
+- Cusumano's summary: *"Every firm attempting to introduce factory concepts and practices
+  encountered problems."*
+
+Two lessons carry over. **The production line handles well-understood work and fails where
+requirements are unstable** — which is where the dated 2026 factory accounts converge too: see
+*Three sequences, one destination* in
+[Theory of Constraints](../../concepts/theory-of-constraints.md#a-worked-sequence), where Huston's
+epics, Ramp's flat releases and Larson's "hard work" are the LAPD project in modern form. And
+**Hitachi's best result came before the tooling**, which is worth remembering when a factory is
+described mainly as a toolchain — Orosz's own framing is that much of what is called a software
+factory in 2026 is better developer tooling plus automation rather than a new concept.
+
+> **Provenance.** Paywalled after section 3 of 7, so the argument for that framing — sections on
+> vendors selling factories, *"what if there is no software factory?"*, and *"ignore the factory
+> and focus on good engineering?"* — is not readable. The history is drawn from Cusumano's MIT
+> paper *Factory Concepts and Practices in Software Development*.
 
 ## The production line
 
