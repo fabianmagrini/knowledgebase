@@ -83,7 +83,8 @@ related:
   - reading/durable-execution-for-agents.md
   - case-studies/uber-agent-skills-platform.md
   - reading/external-sandboxes-for-coding-agents.md
-updated: 2026-12-05
+  - reading/enterprise-agent-delivery.md
+updated: 2026-12-13
 ---
 
 # AI-Native Engineering — Overview
@@ -280,6 +281,11 @@ A map of the notes on building software with AI agents. They answer different qu
   — Anthropic's composition patterns (prompt chaining, routing, parallelization,
   orchestrator–workers, evaluator–optimizer, autonomous agents), simplicity-first, and when *not*
   to use agents *(in reading)*.
+- [Enterprise Agent Delivery](../../reading/enterprise-agent-delivery.md) — business-workflow
+  agents from idea to regulated production: the build is rarely the long pole, two gates before
+  building (agent-shaped? ready?), evals from production snapshots weighted by error cost,
+  hill-climbing with a stop rule, and shadow mode graded on the same rubric as the human process
+  *(in reading; Anthropic FDE, vendor-authored)*.
 - [Long-Running Agents](long-running-agents.md) — the durability layer: the three walls (context
   rot, no persistent state, no self-verification), brain/hands/session, checkpoints, and memory.
 - [Long-Horizon Agents and Durable Execution](../../reading/durable-execution-for-agents.md) — what

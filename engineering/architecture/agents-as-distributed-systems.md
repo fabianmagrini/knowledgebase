@@ -27,8 +27,9 @@ related:
   - engineering/architecture/inference-serving-infrastructure.md
   - case-studies/datadog-continuous-spec-validation.md
   - reading/durable-execution-for-agents.md
+  - reading/enterprise-agent-delivery.md
 source: "https://www.infoq.com/articles/distributed-systems-microservices-agentic-ai/"
-updated: 2026-11-28
+updated: 2026-12-13
 ---
 
 # Agents as Distributed Systems

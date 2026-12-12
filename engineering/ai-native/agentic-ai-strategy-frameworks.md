@@ -5,7 +5,7 @@ description: "Practical frameworks for classifying, planning, and implementing A
 tags: [ai-engineering, agentic-workflows]
 topic: engineering/ai-native
 status: notes
-updated: 2026-11-09
+updated: 2026-12-13
 related:
   - engineering/ai-native/agentic-sdlc.md
   - engineering/ai-native/agentic-sdlc-maturity-model.md
@@ -22,6 +22,7 @@ related:
   - leadership/plan-is-not-a-strategy.md
   - engineering/practices/change-absorption-capacity.md
   - sre/ai-sre-and-the-incident-path.md
+  - reading/enterprise-agent-delivery.md
 source: "https://gist.github.com/fabianmagrini/58ece8f11d73cc33cf5c706ac5d37488; https://learnings.aleixmorgadas.dev/p/agentic-development-and-engineering"
 ---
 

@@ -25,6 +25,7 @@ related:
   - engineering/ai-native/dora-ai-capabilities.md
   - case-studies/netflix-ontology-driven-observability.md
   - case-studies/imprint-bottleneck-sequence.md
+  - reading/enterprise-agent-delivery.md
 source: "https://martinfowler.com/articles/making-data-ready-for-agentic-ai.html"
 updated: 2026-12-13
 ---

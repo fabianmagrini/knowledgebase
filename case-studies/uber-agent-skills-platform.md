@@ -16,6 +16,7 @@ related:
   - engineering/ai-native/activity-metrics-obsolete.md
   - reading/external-sandboxes-for-coding-agents.md
   - engineering/ai-native/agentic-verification.md
+  - reading/enterprise-agent-delivery.md
 source: "https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/"
 updated: 2026-12-13
 ---
