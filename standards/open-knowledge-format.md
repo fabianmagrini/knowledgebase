@@ -14,8 +14,9 @@ related:
   - reading/llm-maintained-wiki.md
   - standards/agent-interop-protocols.md
   - case-studies/netflix-ontology-driven-observability.md
+  - case-studies/imprint-bottleneck-sequence.md
 source: "https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/; https://ben.balter.com/2026/10/26/documentation-quality-is-ai-quality/"
-updated: 2026-12-05
+updated: 2026-12-13
 ---
 
 # Open Knowledge Format (OKF)

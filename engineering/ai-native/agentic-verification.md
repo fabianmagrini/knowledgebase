@@ -36,6 +36,7 @@ related:
   - case-studies/x-web-rewrite.md
   - case-studies/datadog-continuous-spec-validation.md
   - case-studies/two-person-software-factory.md
+  - case-studies/imprint-bottleneck-sequence.md
 source: "https://addyo.substack.com/p/agentic-verification"
 updated: 2026-12-13
 ---

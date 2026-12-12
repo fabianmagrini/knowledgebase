@@ -25,8 +25,9 @@ related:
   - product/modelling-business-impact.md
   - case-studies/x-web-rewrite.md
   - concepts/positive-friction.md
+  - case-studies/imprint-bottleneck-sequence.md
 source: "https://lethain.com/revised-rules-of-engineering-leadership/; https://lethain.com/decisions-not-dates/"
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Revised Rules of Engineering Leadership

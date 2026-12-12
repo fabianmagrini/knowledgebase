@@ -28,8 +28,9 @@ related:
   - sre/ai-sre-and-the-incident-path.md
   - case-studies/tano-eleven-x-pr-throughput.md
   - engineering/ai-native/review-replacement.md
+  - case-studies/imprint-bottleneck-sequence.md
 source: "https://rootly.com/blog/why-we-got-rid-of-our-small-pr-rule"
-updated: 2026-11-08
+updated: 2026-12-13
 ---
 
 # Rootly Dropped Its Small-PR Rule

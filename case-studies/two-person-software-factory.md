@@ -14,6 +14,7 @@ related:
   - engineering/ai-native/agent-backpressure-loops.md
   - case-studies/ramp-inspect-agent-platform.md
   - engineering/ai-native/activity-metrics-obsolete.md
+  - case-studies/imprint-bottleneck-sequence.md
 source: "https://cate.blog/2026/12/01/what-validation-looks-like-in-a-two-person-software-factory/; https://cate.blog/2026/11/17/seeing-the-bottlenecks-in-the-software-factory/"
 updated: 2026-12-13
 ---

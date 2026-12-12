@@ -22,6 +22,7 @@ related:
   - concepts/positive-friction.md
   - case-studies/ramp-inspect-agent-platform.md
   - case-studies/two-person-software-factory.md
+  - case-studies/imprint-bottleneck-sequence.md
 source: "Eliyahu M. Goldratt — The Goal (1984) and Theory of Constraints (1990); https://cate.blog/2026/11/17/seeing-the-bottlenecks-in-the-software-factory/"
 updated: 2026-12-13
 ---
@@ -147,6 +148,18 @@ Two things the sequence adds to the section above:
 Her follow-up post measures what came next — epics open rising 35 → 76 in four months while
 resolution plateaued at ~15 a month — in
 [A Two-Person Software Factory](../case-studies/two-person-software-factory.md).
+
+**Three sequences, one destination.** Two further dated accounts have since been recorded:
+[Imprint](../case-studies/imprint-bottleneck-sequence.md) (Will Larson; ten constraints over a year,
+from deploy and release through *approvable* PRs to running out of easy work) and
+[Ramp](../case-studies/ramp-inspect-agent-platform.md) (~300 engineers). At three very different
+scales they end in the same place. Huston's epics pile up (35 → 76 open); Ramp commits 6× the code
+with product releases flat; Larson names **hard work** as the bottleneck, noting that *"the
+bottleneck a year ago was development bandwidth, but that's not true today."* Once generation,
+review and validation have been worked through, **the constraint arrives at the judgement-heavy
+work no harness yet speeds up**. Three self-reported accounts are a convergence, not a proof —
+but it is the strongest pattern these sources jointly support, and it is what the step-5 prediction
+says should happen.
 
 ## Two faces of one principle
 

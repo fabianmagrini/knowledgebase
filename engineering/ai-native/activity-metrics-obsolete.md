@@ -36,6 +36,7 @@ related:
   - case-studies/oracle-ai-agent-memory.md
   - case-studies/uber-agent-skills-platform.md
   - case-studies/two-person-software-factory.md
+  - case-studies/imprint-bottleneck-sequence.md
 source: "https://bharatsharma.pro/articles/activity-based-engineering-metrics-are-obsolete; https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers"
 updated: 2026-12-13
 ---
