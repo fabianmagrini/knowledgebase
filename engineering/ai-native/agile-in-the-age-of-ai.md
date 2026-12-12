@@ -20,8 +20,9 @@ related:
   - product/four-abstraction-levels-of-refinement.md
   - case-studies/tano-eleven-x-pr-throughput.md
   - product/predictability-vs-outcomes.md
+  - reading/broker-workbench-agentic-sdlc.md
 source: "https://miren.dev/blog/agile-in-the-age-of-ai"
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Agile in the Age of AI
@@ -85,6 +86,11 @@ keeps AI-generated diffs within human comprehension.
 - **Retrospectives** should examine sustainable pace and cognitive load, not only velocity.
 - **PR reviews** require deliberate sizing discipline to stay within human comprehension.
 - **Pairing** shifts from pair programming to human–AI iteration with human review gates.
+
+A counter-position with evidence: Marsh's Broker WorkBench team **retired** estimation, sprint
+planning, refinement and grooming rather than evolving them — encoding each as an agent first, and
+removing any ceremony whose output had no downstream consumer. See
+[Rebuilding an Enterprise SDLC Around Coding Agents](../../reading/broker-workbench-agentic-sdlc.md).
 
 ## Anti-patterns
 

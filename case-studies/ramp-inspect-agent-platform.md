@@ -29,6 +29,7 @@ related:
   - concepts/theory-of-constraints.md
   - case-studies/two-person-software-factory.md
   - case-studies/imprint-bottleneck-sequence.md
+  - reading/broker-workbench-agentic-sdlc.md
 source: "https://newsletter.pragmaticengineer.com/p/why-ramp-built-inspect; https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
 updated: 2026-12-13
 ---

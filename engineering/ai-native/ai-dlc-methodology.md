@@ -15,8 +15,9 @@ related:
   - engineering/ai-native/agile-in-the-age-of-ai.md
   - engineering/ai-native/spec-driven-development.md
   - engineering/ai-native/ai-sdlc-terminology.md
+  - reading/broker-workbench-agentic-sdlc.md
 source: "https://specs.md/methodology/sdlc-reimagined"
-updated: 2026-06-20
+updated: 2026-12-13
 ---
 
 # AI-DLC and the Reimagined SDLC

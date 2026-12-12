@@ -21,6 +21,7 @@ related:
   - engineering/architecture/layered-architecture.md
   - engineering/architecture/functional-core-imperative-shell.md
   - standards/finos-calm.md
+  - reading/broker-workbench-agentic-sdlc.md
 source: "https://nick-tune.me/blog/2026-08-13-enforced-application-architecture-for-agents-and-humans/"
 updated: 2026-12-13
 ---

@@ -24,6 +24,7 @@ related:
   - case-studies/two-person-software-factory.md
   - case-studies/imprint-bottleneck-sequence.md
   - engineering/ai-native/ai-factory.md
+  - reading/broker-workbench-agentic-sdlc.md
 source: "Eliyahu M. Goldratt — The Goal (1984) and Theory of Constraints (1990); https://cate.blog/2026/11/17/seeing-the-bottlenecks-in-the-software-factory/"
 updated: 2026-12-13
 ---

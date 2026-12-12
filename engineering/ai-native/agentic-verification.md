@@ -39,6 +39,7 @@ related:
   - case-studies/imprint-bottleneck-sequence.md
   - case-studies/uber-agent-skills-platform.md
   - sre/ai-sre-and-the-incident-path.md
+  - reading/broker-workbench-agentic-sdlc.md
 source: "https://addyo.substack.com/p/agentic-verification; https://tanstack.com/blog/introducing-tanstack-oracles"
 updated: 2026-12-13
 ---

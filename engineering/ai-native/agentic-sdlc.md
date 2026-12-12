@@ -5,7 +5,7 @@ description: "How agents reshape the SDLC once implementation is cheap: the phas
 tags: [ai-engineering, architecture, ci-cd, agentic-workflows]
 topic: engineering/ai-native
 status: notes
-updated: 2026-12-05
+updated: 2026-12-13
 related:
   - engineering/ai-native/ai-sdlc-terminology.md
   - engineering/ai-native/ai-factory.md
@@ -35,6 +35,7 @@ related:
   - reading/factory-engineers.md
   - engineering/ai-native/long-running-agents.md
   - reading/durable-execution-for-agents.md
+  - reading/broker-workbench-agentic-sdlc.md
 source: "https://gist.github.com/fabianmagrini/4862954cd301634ab4bfd595c00ea52c; https://claude.com/resources/articles/the-ai-native-sdlc-playbook"
 ---
 

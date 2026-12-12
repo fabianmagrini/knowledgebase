@@ -84,6 +84,7 @@ related:
   - case-studies/uber-agent-skills-platform.md
   - reading/external-sandboxes-for-coding-agents.md
   - reading/enterprise-agent-delivery.md
+  - reading/broker-workbench-agentic-sdlc.md
 updated: 2026-12-13
 ---
 
@@ -286,6 +287,11 @@ A map of the notes on building software with AI agents. They answer different qu
   building (agent-shaped? ready?), evals from production snapshots weighted by error cost,
   hill-climbing with a stop rule, and shadow mode graded on the same rubric as the human process
   *(in reading; Anthropic FDE, vendor-authored)*.
+- [Rebuilding an Enterprise SDLC Around Coding Agents](../../reading/broker-workbench-agentic-sdlc.md)
+  — Marsh's experience report, the one agentic-SDLC account here written as research: ceremonies
+  retired rather than automated, estimation failing because agent throughput is non-linear,
+  executable discovery from disposable prototypes, a state machine in the schema and falsifying
+  review agents; ~12 months and ~60% cost saved, with threats to validity stated *(in reading)*.
 - [Long-Running Agents](long-running-agents.md) — the durability layer: the three walls (context
   rot, no persistent state, no self-verification), brain/hands/session, checkpoints, and memory.
 - [Long-Horizon Agents and Durable Execution](../../reading/durable-execution-for-agents.md) — what
