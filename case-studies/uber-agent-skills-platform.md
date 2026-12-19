@@ -17,8 +17,9 @@ related:
   - reading/external-sandboxes-for-coding-agents.md
   - engineering/ai-native/agentic-verification.md
   - reading/enterprise-agent-delivery.md
+  - engineering/ai-native/harness-engineering.md
 source: "https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/"
-updated: 2026-12-13
+updated: 2026-12-19
 ---
 
 # Uber's Agent Skills Platform
@@ -161,7 +162,7 @@ its payoff is not yet reported.
 
 Cost per invocation is computed from cumulative session-cost snapshots. The levers:
 
-1. **Code Mode** — deterministic steps become scripts that call tools through Uber's gateway,
+1. **Code Mode** ([the pattern](../engineering/ai-native/harness-engineering.md#code-mode)) — deterministic steps become scripts that call tools through Uber's gateway,
    writing results to files so the model reads only what it needs. *"Code is cheaper, easier to
    test, and has better outcomes for deterministic work than LLMs."*
 2. **Subagent on a cheaper model** for delegable work.

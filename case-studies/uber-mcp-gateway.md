@@ -29,8 +29,9 @@ related:
   - sre/ai-sre-and-the-incident-path.md
   - case-studies/netflix-ontology-driven-observability.md
   - case-studies/uber-agent-skills-platform.md
+  - engineering/ai-native/harness-engineering.md
 source: "https://www.uber.com/gb/en/blog/designing-mcp-gateway/; https://newsletter.pragmaticengineer.com/p/ubers-ai-infra-from-the-inside; https://blog.jetbrains.com/go/2026/11/20/jetbrains-air-in-goland/"
-updated: 2026-12-05
+updated: 2026-12-19
 ---
 
 # Uber's MCP Gateway
@@ -132,7 +133,7 @@ elsewhere in these notes:
 |---|---|
 | **Omni MCP** | A single proxy server fronting all gateway servers, supporting **incremental discovery** — agents progressively discover servers and tools rather than loading everything upfront |
 | **Response Projection** | *"a GraphQL-like calling pattern for MCP tools"* — inject a field instructing the gateway to return "only the needed fields, not all", trimming responses at runtime |
-| **Code Mode** | For shell environments: three CLI commands (list, search, call), agents write tool output straight to files, and **no local MCP server installation** is needed |
+| **Code Mode** | For shell environments: three CLI commands (list, search, call), agents write tool output straight to files, and **no local MCP server installation** is needed — the gateway variant of the [Code Mode pattern](../engineering/ai-native/harness-engineering.md#code-mode) |
 
 **Response Projection is the sharpest.** It treats token cost as a **response-shape** problem
 rather than a model-choice or prompt-length problem — an angle both

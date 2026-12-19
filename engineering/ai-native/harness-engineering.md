@@ -41,8 +41,12 @@ related:
   - reading/courses.md
   - case-studies/x-web-rewrite.md
   - reading/external-sandboxes-for-coding-agents.md
-source: "https://diego-pacheco.blogspot.com/2026/05/harness-engineering.html"
-updated: 2026-12-05
+  - reading/durable-execution-for-agents.md
+  - engineering/architecture/agents-as-distributed-systems.md
+  - case-studies/uber-mcp-gateway.md
+  - case-studies/uber-agent-skills-platform.md
+source: "https://diego-pacheco.blogspot.com/2026/05/harness-engineering.html; https://generativeprogrammer.com/p/the-code-mode-pattern-explained"
+updated: 2026-12-19
 ---
 
 # Harness Engineering
@@ -86,6 +90,55 @@ The article catalogs a large set of patterns (it cites ~46); three representativ
   review."
 
 A related building block is the **skill**: a reusable, Markdown-defined harness component.
+
+### Code Mode
+
+A fourth pattern, used in these notes before it was defined. [Bilgin
+Ibryam](https://generativeprogrammer.com/p/the-code-mode-pattern-explained) (December 2026): instead of
+calling tools one at a time and passing every intermediate result back through the context, **the
+model writes a program that calls the tools and processes their results, the host runs it, and only
+selected output returns to the model.** *"The model still decides what to investigate and interprets
+the returned evidence"*; the program does the mechanical part — passing IDs, looping, sorting,
+joining. Runtimes usually present tools as generated typed signatures (often TypeScript), paired
+with a tool-search step so the model need not load the whole catalogue.
+
+Three variants, by where the code runs:
+
+| Where | Example | Suits |
+|---|---|---|
+| **Client** — the harness hosts the runtime | Claude Code's experimental Code Mode | Control over integration, permissions and limits; needs a client that can run generated code |
+| **Server** — a provider hosts it beside its APIs | Cloudflare's and Datadog's MCP servers | Providers with many operations or large data; limited to that provider's tools |
+| **Gateway** — between clients and upstream MCP servers | agentgateway | Shared services, and clients without Code Mode support |
+
+[Uber's MCP Gateway](../../case-studies/uber-mcp-gateway.md) and
+[Uber's Agent Skills Platform](../../case-studies/uber-agent-skills-platform.md) both describe the
+**gateway** variant: scripts call tools through the gateway and write results to files.
+
+The costs, each already held elsewhere in another form:
+
+- **Partial writes.** *"A timeout does not undo earlier calls"*, so retrying a whole script repeats
+  side effects it already completed — the idempotency requirement in
+  [Long-Horizon Agents and Durable Execution](../../reading/durable-execution-for-agents.md),
+  arriving with a script instead of a workflow step.
+- **Hidden fan-out.** One script can make many upstream calls while appearing to the model as one,
+  so budgets and tracing have to count inside the script — the amplification-hidden-behind-one-call
+  shape in [Agents as Distributed Systems](../architecture/agents-as-distributed-systems.md).
+- **Isolation varies.** Cloudflare's isolate has no filesystem, no environment variables and outbound
+  fetch off by default; Claude Code's shell sandbox does not isolate the JavaScript itself. Which is
+  [External Sandboxes](../../reading/external-sandboxes-for-coding-agents.md)' point: the protection
+  is only as good as its coverage.
+
+When to use which: **direct calls** for small single-tool answers; **Code Mode** when the sequence of
+calls varies with the question and most of the work is mechanical; **a maintained function** for a
+fixed, repeated workflow, because it is easier to test and operate. That last option is Uber's rule
+too — *"code is cheaper, easier to test, and has better outcomes for deterministic work."*
+
+> **Provenance.** The first post in Ibryam's *Agentic Design Patterns* series, with an Oracle-sponsored
+> block. Its figures — Pydantic's 5,276-run benchmark, agentgateway's 20-call and 4 MiB limits per
+> execution, Claude Code's 2-hour background limit — are cited from vendors and tool authors, not
+> measured; the worked example is pseudocode. Also the eleventh Ibryam source in these notes, which
+> [Latency Patterns](../../concepts/latency-patterns.md) already flags as over-representation — hence a
+> section here rather than a note of its own.
 
 ## Trade-offs
 

@@ -17,8 +17,9 @@ related:
   - engineering/ai-native/agentic-sdlc.md
   - case-studies/netflix-ontology-driven-observability.md
   - case-studies/ramp-inspect-agent-platform.md
+  - engineering/ai-native/harness-engineering.md
 source: "https://martinfowler.com/articles/durable-execution-agents.html"
-updated: 2026-12-05
+updated: 2026-12-19
 ---
 
 # Long-Horizon Agents and Durable Execution

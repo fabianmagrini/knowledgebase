@@ -28,8 +28,9 @@ related:
   - case-studies/datadog-continuous-spec-validation.md
   - reading/durable-execution-for-agents.md
   - reading/enterprise-agent-delivery.md
+  - engineering/ai-native/harness-engineering.md
 source: "https://www.infoq.com/articles/distributed-systems-microservices-agentic-ai/"
-updated: 2026-12-13
+updated: 2026-12-19
 ---
 
 # Agents as Distributed Systems
