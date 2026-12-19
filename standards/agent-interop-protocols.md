@@ -22,8 +22,12 @@ related:
   - case-studies/uber-mcp-gateway.md
   - engineering/architecture/llm-platform-engineering.md
   - engineering/architecture/agents-as-distributed-systems.md
-source: "https://generativeprogrammer.com/p/the-emerging-standards-behind-ai; https://blog.jetbrains.com/go/2026/11/20/jetbrains-air-in-goland/"
-updated: 2026-11-21
+  - engineering/ai-native/long-running-agents.md
+  - case-studies/uber-agent-skills-platform.md
+  - case-studies/perplexity-harness-architecture.md
+  - reading/enterprise-agent-delivery.md
+source: "https://generativeprogrammer.com/p/the-emerging-standards-behind-ai; https://blog.jetbrains.com/go/2026/11/20/jetbrains-air-in-goland/; https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html"
+updated: 2026-12-19
 ---
 
 # Agent Interoperability Protocols
@@ -60,6 +64,7 @@ OpenTelemetry GenAI conventions appear nowhere. This is the place to look them u
 | Agent → **domain knowledge** | **Agent Skills** | A directory format: a required `SKILL.md` plus supporting assets |
 | Agent → **packaged capability** | **Plugins** | Two formats — Claude Code (product-specific) and Agent Plugins (portable MCP + Skills bundles) |
 | Agent → **observability** | **OpenTelemetry GenAI** | Vendor-neutral semantic conventions for tracing a run across models, tools and MCP |
+| Agent run → **evaluation and training** | **ATIF** (Agent Trajectory Interchange Format) | A portable record of a whole session — steps, tool calls and results, tokens and cost — read after the fact *(added December 2026; see below)* |
 | **IDE** → coding agent | **ACP** (Agent Client Protocol, JSON-RPC 2.0) | IDE-to-agent connection with capability negotiation |
 
 Two observations about the shape of that table, rather than its contents.
@@ -82,6 +87,53 @@ unsettled boundary, and the place to expect consolidation.
 > ACP host, which is evidence that the **IDE → agent** boundary is the one actually consolidating
 > rather than merely specified. *(Product announcement; the canonical URL 403s to automated
 > fetch, so this is from search indexing and no architecture detail is available.)*
+
+### A boundary the original map missed: the trajectory
+
+The map above has observability as **live** tracing. It has no row for the **after-the-fact
+record** that evaluation, training and failure analysis read — and every harness writes its own.
+[Google and the Harbor project](https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html) (December 2026)
+put a number on the cost: surveying 30 existing trajectory converters turned up *five different
+names for cache-write tokens and six for tool errors*. A team running three harnesses maintains
+three parsers.
+
+**ATIF** — the Agent Trajectory Interchange Format, maintained by Harbor under Apache 2.0 with
+changes through public RFCs — is the contract for that boundary. The authors draw the line against
+OpenTelemetry themselves: OTel carries live traces, logs and metrics; ATIF is a portable record of a
+whole session, read later. **Complementary, not competing** — the same independent-contracts shape
+as the rest of this table.
+
+What v2.0 models is a fair list of what recent notes here found matters in a real run:
+
+- **Subagents, retries, rewinds and forks** as sibling trajectories linked by parent and ancestor
+  IDs, rather than nested inside one document.
+- **Context compaction** as its own record (`Step.compaction`) — the event
+  [Perplexity's harness](../case-studies/perplexity-harness-architecture.md) engineers around.
+- **Large outputs externalised** — a 16 KiB inline preview, full bytes stored by SHA-256 in a
+  bundle — after v1 files reached 30–100+ MB.
+- **Crash-safe streaming**: a live event log (`.atif-e.jsonl`) consolidated into a finished
+  trajectory (`.atif.jsonl`), folding model chunks by response ID without double-counting tokens.
+- **Namespaced extensions** in place of ad-hoc `extra` fields, plus Protobuf definitions and a
+  four-table SQL schema for analysis.
+
+One limitation to know: **trace and span IDs on raw events are not carried into consolidated
+steps**, so joining a trajectory back to its OTel trace has to be done deliberately — bundle the raw
+log, or store the IDs in an extension. Work on OTel attributes for building trajectories from trace
+data has been presented to the OTel GenAI group but is unfinished.
+
+Why it matters here: several notes depend on reading trajectories without a common format for them —
+[Uber](../case-studies/uber-agent-skills-platform.md) grades 80% of its evals on trajectory,
+[Enterprise Agent Delivery](../reading/enterprise-agent-delivery.md) clusters failures across
+trajectories, and [Long-Running Agents](../engineering/ai-native/long-running-agents.md) makes the
+session log *"what makes the system recoverable and auditable."* ATIF is the candidate interchange
+format for that log.
+
+> **Provenance.** Written by the format's backers, with quoted endorsements (Hugging Face, Block,
+> NVIDIA NeMo, Arize Phoenix, Letta) rather than independent evidence. Adoption is reported across
+> 30+ Harbor harnesses and Google's Kaggle Benchmarks and Gemini evaluations; Google's Agents CLI
+> 2.0 and Agent Command Center are alpha, and v2.1 is already in progress. v1 files are read without
+> rewriting, with lossless upgrade and downgrade. The same caution as the rest of this note: trust
+> the row, treat the name as a snapshot.
 
 ## Adoption order
 

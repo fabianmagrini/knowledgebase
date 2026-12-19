@@ -15,6 +15,7 @@ related:
   - engineering/ai-native/model-routing-and-ai-gateways.md
   - sre/ai-sre-and-the-incident-path.md
   - engineering/architecture/primitives-over-frameworks.md
+  - standards/agent-interop-protocols.md
 source: "https://www.perplexity.ai/hub/blog/intelligence-architecture"
 updated: 2026-12-19
 ---

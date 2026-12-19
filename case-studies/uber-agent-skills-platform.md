@@ -19,6 +19,7 @@ related:
   - reading/enterprise-agent-delivery.md
   - engineering/ai-native/harness-engineering.md
   - case-studies/perplexity-harness-architecture.md
+  - standards/agent-interop-protocols.md
 source: "https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/"
 updated: 2026-12-19
 ---

@@ -36,8 +36,9 @@ related:
   - engineering/ai-native/agentic-code-review.md
   - case-studies/doordash-flag-cleanup-agents.md
   - reading/durable-execution-for-agents.md
+  - standards/agent-interop-protocols.md
 source: "https://addyo.substack.com/p/long-running-agents; https://generativeprogrammer.com/p/the-evolution-of-agentic-loops"
-updated: 2026-11-28
+updated: 2026-12-19
 ---
 
 # Long-Running Agents
@@ -87,7 +88,8 @@ The architectural pattern the major labs converge on decouples three concerns:
 Decoupling these is what lets the system survive component failure and swap models
 without rewriting everything; coupling them means stale assumptions force wholesale
 changes. The **session log — not the prompt — is what makes the system
-recoverable and auditable.**
+recoverable and auditable.** A portable format for that log is emerging:
+ATIF, in [Agent Interoperability Protocols](../../standards/agent-interop-protocols.md#a-boundary-the-original-map-missed-the-trajectory).
 
 ## Patterns for going long
 

@@ -14,8 +14,9 @@ related:
   - engineering/architecture/agents-as-distributed-systems.md
   - engineering/ai-native/agentic-autonomy-levels.md
   - case-studies/uber-agent-skills-platform.md
+  - standards/agent-interop-protocols.md
 source: "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
-updated: 2026-12-13
+updated: 2026-12-19
 ---
 
 # Enterprise Agent Delivery
