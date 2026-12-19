@@ -15,8 +15,8 @@ related:
   - leadership/raising-problems-without-complaining.md
   - engineering/architecture/adr.md
   - leadership/engineering-leadership-overview.md
-source: "https://thrivinginengineering.substack.com/p/conflict-resolution-for-engineering-managers"
-updated: 2026-12-05
+source: "https://thrivinginengineering.substack.com/p/conflict-resolution-for-engineering-managers; https://louisedeason.substack.com/p/seven-phrases-i-stole-from-staff"
+updated: 2026-12-19
 ---
 
 # Conflict Resolution for Engineering Managers
@@ -103,6 +103,16 @@ The tool is a set of trade-off questions that force the concern into the open: *
 time? What risk does it add or remove? What do we lose by cutting scope? How reversible is it? Who
 makes the final call?* The last question is the one that turns an argument back into a decision,
 and its answer is the ownership zone above.
+
+One more question, from [Louise Deason](https://louisedeason.substack.com/p/seven-phrases-i-stole-from-staff)
+(May 2026), does a job none of those do: it tells you **in the room** whether a technical
+disagreement is actually technical. Ask each side **"What would change your mind?"** If both can
+name the evidence that would prove them wrong, the dispute is testable — go and get the evidence.
+If they cannot, it is probably not about the technical issue at all, and belongs in another row of
+the table above. That is the in-the-moment counterpart to the post-conflict check below, which only
+catches a miscategorised argument after it recurs. Two cautions she gives: the wording matters —
+*"what would change your mind"* reads as curious, *"what would convince you you were wrong"* as
+adversarial — and she asks it of herself too.
 
 Listening comes first. Acknowledge the concern before problem-solving (*"I understand that you're
 concerned about how long this will take"*), ask for specific examples rather than accepting
