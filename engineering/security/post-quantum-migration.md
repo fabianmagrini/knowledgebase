@@ -1,7 +1,7 @@
 ---
 type: note
 title: Post-Quantum Migration and Crypto Agility
-description: "The transition away from quantum-vulnerable public-key cryptography, from the primary documents: NIST IR 8547's deprecate-after-2030, disallow-after-2035 schedule and the earlier federal deadlines, ML-KEM-768 as the default, hybrids as a temporary hedge, and the December 2026 statement that AI-driven cryptographic discoveries are real but not an immediate and widespread threat — with crypto agility as the durable practice."
+description: "The transition away from quantum-vulnerable public-key cryptography, from the primary documents: NIST IR 8547's deprecate-after-2030, disallow-after-2035 schedule and the earlier federal deadlines, ML-KEM-768 as the default, hybrids as a temporary hedge, and the December 2026 statement that AI-driven cryptographic discoveries are real but not an immediate and widespread threat — with Australia's stricter line (cease by end-2030, hybrids not recommended) and crypto agility as the durable practice."
 tags: [security, governance, reading]
 topic: engineering/security
 status: notes
@@ -11,7 +11,7 @@ related:
   - engineering/security/governing-ai-in-the-cloud.md
   - engineering/architecture/reversibility-decays.md
   - standards/finos-calm.md
-source: "https://doi.org/10.6028/NIST.IR.8547; https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf; https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+source: "https://doi.org/10.6028/NIST.IR.8547; https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf; https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/; https://www.cyber.gov.au/publication/planning-for-post-quantum-cryptography"
 updated: 2026-12-19
 ---
 
@@ -114,6 +114,38 @@ So adopting a hybrid commits you to migrating twice. It is still the right first
 internet-facing key exchange — the AI-cryptanalysis news is precisely the kind of surprise a hybrid
 hedges — but it is a step, not a destination.
 
+## Australia: a stricter line
+
+The Australian Signals Directorate's [*Planning for post-quantum cryptography*](https://www.cyber.gov.au/publication/planning-for-post-quantum-cryptography)
+(first published 2022, last updated September 2025) differs from NIST in three concrete ways:
+
+| | NIST IR 8547 (US) | ASD (Australia) |
+|---|---|---|
+| **End of traditional asymmetric cryptography** | Deprecated after 2030, disallowed after 2035 — earlier for federal high-value systems | **Cease use by the end of 2030** — RSA, DH, ECDH, ECDSA — with no 2030–2035 window |
+| **PQ/traditional hybrids** | Accommodated, as a hedge expected to be temporary | *"ASD does not recommend, but does not prohibit"* them: the traditional half becomes obsolete once a quantum computer exists, so *"all organisations should expect to transition to purely post-quantum cryptographic algorithms"* |
+| **Quantum key distribution** | — | **Not supported**, citing specialised hardware and concerns about availability and native authentication |
+
+ASD's milestones, one of which falls now:
+
+| By | Milestone |
+|---|---|
+| **End of 2026** | A refined transition plan, accounting for security goals, risk tolerance, dependencies and the value of the data |
+| **End of 2028** | Transition commenced, starting with critical systems, highly sensitive or long-lived data, and systems likely to be slow to update |
+| **End of 2030** | Transition complete |
+| **After 2030** | Continuous monitoring and validation of the PQC implementation |
+
+The 2030 date *"includes contingencies for disruptive technology breakthroughs"*, and organisations
+are told to add contingency of their own for internal delays. Two further points of practice: use
+standardised, reputable libraries — *"do not rush ahead of standardised and verified
+implementations"* — and expect mild increases in data sizes and computation from the new algorithms.
+
+> **Limits of this section.** ASD's page defers approved algorithms, key sizes and parameters to the
+> **Information Security Manual (ISM)**, which was not read for this note; it is reported to approve
+> only the highest-strength parameter sets, in contrast to NIST's ML-KEM-768 default, but that is
+> unverified here. The page also predates both December 2026 statements — it links NIST IR 8547's
+> 2024 draft and says nothing about AI-driven cryptanalysis. Read via a reader proxy; the site
+> refuses automated fetch.
+
 ## Crypto agility is the actual practice
 
 NIST's closing requirement is not an algorithm:
@@ -132,7 +164,13 @@ What agility means in practice, from NIST and the industry responses:
    hard-coded algorithm choices, and what partners and suppliers use on your behalf. Microsoft
    describes discovery across applications, infrastructure and source code, surfacing findings as code
    scanning alerts; the Linux Foundation's Post-Quantum Cryptography Alliance is working on letting
-   algorithms change *"through a configuration update"* rather than code changes.
+   algorithms change *"through a configuration update"* rather than code changes. ASD names the
+   artefact: a **cryptographic bill of materials (CBOM)** — like an SBOM, capturing the products,
+   libraries, algorithms, protocols, parameters, versions and configurations a system relies on, in
+   the context they are used. It can start as *"a simple list of critical security functions"*.
+   ASD's **LATICE** phases make the whole sequence explicit: **L**ocate, **A**ssess, **T**riage,
+   **I**mplement, **C**ommunicate and **E**ducate — with triage weighing whether a system is bespoke
+   or commodity, interacts externally, has non-cryptographic protections, and its refresh cadence.
 2. **Prioritise by data lifetime and exposure.** *"Systems that protect data with long-term
    confidentiality needs warrant the earliest transitions"* — then internet-facing paths, remote
    access and sensitive data crossing the open internet.
