@@ -17,8 +17,9 @@ related:
   - case-studies/stripe-kai-agent-platform.md
   - engineering/architecture/reversibility-decays.md
   - case-studies/vercel-v0-instant-navigations.md
+  - case-studies/perplexity-harness-architecture.md
 source: "https://www.robinwieruch.de/agentic-coding-bet-on-primitives/"
-updated: 2026-08-08
+updated: 2026-12-19
 ---
 
 # Primitives Over Opinionated Frameworks

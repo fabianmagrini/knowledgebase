@@ -85,7 +85,8 @@ related:
   - reading/external-sandboxes-for-coding-agents.md
   - reading/enterprise-agent-delivery.md
   - reading/broker-workbench-agentic-sdlc.md
-updated: 2026-12-13
+  - case-studies/perplexity-harness-architecture.md
+updated: 2026-12-19
 ---
 
 # AI-Native Engineering — Overview
@@ -248,6 +249,10 @@ A map of the notes on building software with AI agents. They answer different qu
   disciplines in production at 5,000+ skills: ablation (with vs without the skill), a 5/80/15 eval
   mix graded on trajectory, clean-room evals, agents filing their own papercuts, skills compiled
   from a spec per model, and cost per invocation *(in case-studies)*.
+- [Perplexity's Harness Architecture](../../case-studies/perplexity-harness-architecture.md) — harness
+  efficiency, measured: Code Mode A/B-tested, tools cut from 42 to about a dozen, prefix stability
+  treated as an API contract with polling sized to the cache lifetime, and compaction made
+  asynchronous *(in case-studies; vendor, leaderboard claims set aside)*.
 - [External Sandboxes for Coding Agents](../../reading/external-sandboxes-for-coding-agents.md) —
   containment that does not depend on model judgment: commands run in a VM with folder mounts and
   an allow-list proxy as the only exits, credential replacement, and fail-closed tool routing

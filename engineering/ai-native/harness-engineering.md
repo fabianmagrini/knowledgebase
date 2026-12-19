@@ -45,6 +45,7 @@ related:
   - engineering/architecture/agents-as-distributed-systems.md
   - case-studies/uber-mcp-gateway.md
   - case-studies/uber-agent-skills-platform.md
+  - case-studies/perplexity-harness-architecture.md
 source: "https://diego-pacheco.blogspot.com/2026/05/harness-engineering.html; https://generativeprogrammer.com/p/the-code-mode-pattern-explained"
 updated: 2026-12-19
 ---
@@ -132,6 +133,11 @@ When to use which: **direct calls** for small single-tool answers; **Code Mode**
 calls varies with the question and most of the work is mechanical; **a maintained function** for a
 fixed, repeated workflow, because it is easier to test and operate. That last option is Uber's rule
 too — *"code is cheaper, easier to test, and has better outcomes for deterministic work."*
+
+The first measured production instance is [Perplexity's Harness
+Architecture](../../case-studies/perplexity-harness-architecture.md): in A/B tests, 21–29% fewer
+input tokens and 8–12% lower session cost, with 67% of executions coming from steps that fan out to
+ten or more calls.
 
 > **Provenance.** The first post in Ibryam's *Agentic Design Patterns* series, with an Oracle-sponsored
 > block. Its figures — Pydantic's 5,276-run benchmark, agentgateway's 20-call and 4 MiB limits per

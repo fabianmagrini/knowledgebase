@@ -27,8 +27,9 @@ related:
   - engineering/ai-native/agentic-ai-strategy-frameworks.md
   - case-studies/netflix-ontology-driven-observability.md
   - engineering/ai-native/agentic-verification.md
+  - case-studies/perplexity-harness-architecture.md
 source: "https://newsletter.pragmaticengineer.com/p/ai-sre; https://claude.com/resources/articles/the-ai-native-sdlc-playbook"
-updated: 2026-12-13
+updated: 2026-12-19
 ---
 
 # AI SRE and the Incident Path

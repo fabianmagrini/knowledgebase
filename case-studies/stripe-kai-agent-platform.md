@@ -22,8 +22,9 @@ related:
   - engineering/architecture/inference-serving-infrastructure.md
   - case-studies/uber-agent-skills-platform.md
   - reading/external-sandboxes-for-coding-agents.md
+  - case-studies/perplexity-harness-architecture.md
 source: "https://www.langchain.com/blog/how-stripe-built-their-knowledge-ai-platform-on-deep-agents"
-updated: 2026-12-05
+updated: 2026-12-19
 ---
 
 # Stripe's Kai Agent Platform

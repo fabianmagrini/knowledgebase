@@ -21,8 +21,9 @@ related:
   - case-studies/uber-mcp-gateway.md
   - reading/ultimate-self-extending-harness.md
   - engineering/architecture/inference-serving-infrastructure.md
+  - case-studies/perplexity-harness-architecture.md
 source: "https://newsletter.pragmaticengineer.com/p/the-pulse-a-new-trend-smart-model"
-updated: 2026-11-15
+updated: 2026-12-19
 ---
 
 # Model Routing and AI Gateways
