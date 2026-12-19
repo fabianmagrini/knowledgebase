@@ -14,8 +14,9 @@ related:
   - leadership/architecture-decision-forum.md
   - case-studies/netflix-service-topology.md
   - standards/open-knowledge-format.md
+  - engineering/security/post-quantum-migration.md
 source: "https://www.infoq.com/articles/architecture-as-code-finos-calm/"
-updated: 2026-12-13
+updated: 2026-12-19
 ---
 
 # FINOS CALM (Architecture as Code)

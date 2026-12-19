@@ -20,7 +20,8 @@ related:
   - engineering/security/agent-skill-security.md
   - engineering/ai-native/activity-metrics-obsolete.md
   - case-studies/anthropic-formal-verification-at-scale.md
-updated: 2026-10-26
+  - engineering/security/post-quantum-migration.md
+updated: 2026-12-19
 ---
 
 # Secure SDLC (DevSecOps)

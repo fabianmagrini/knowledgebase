@@ -25,8 +25,9 @@ related:
   - engineering/architecture/functional-core-imperative-shell.md
   - engineering/ai-native/review-replacement.md
   - concepts/positive-friction.md
+  - engineering/security/post-quantum-migration.md
 source: "https://fffej.substack.com/p/two-way-doors-sometimes-lock-behind; https://www.theengineeringmanager.com/growth/one-way-and-two-way-doors/"
-updated: 2026-12-05
+updated: 2026-12-19
 ---
 
 # Reversibility Decays

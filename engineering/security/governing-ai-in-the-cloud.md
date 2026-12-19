@@ -12,8 +12,9 @@ related:
   - engineering/architecture/design-systems-ai-control-plane.md
   - engineering/security/agent-skill-security.md
   - engineering/architecture/inference-serving-infrastructure.md
+  - engineering/security/post-quantum-migration.md
 source: "https://www.infoq.com/articles/governing-ai-cloud-guide/"
-updated: 2026-11-15
+updated: 2026-12-19
 ---
 
 # Governing AI in the Cloud
