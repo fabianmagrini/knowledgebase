@@ -21,8 +21,9 @@ related:
   - engineering/architecture/llm-platform-engineering.md
   - case-studies/uber-agent-skills-platform.md
   - reading/external-sandboxes-for-coding-agents.md
+  - reading/no-receipt-no-deploy.md
 source: "https://generativeprogrammer.com/p/10-open-source-projects-for-securing"
-updated: 2026-12-05
+updated: 2026-12-27
 ---
 
 # Securing AI Agent Skills

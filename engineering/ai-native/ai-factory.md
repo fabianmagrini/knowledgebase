@@ -19,7 +19,8 @@ related:
   - case-studies/uber-mcp-gateway.md
   - concepts/theory-of-constraints.md
   - engineering/architecture/comprehension-as-architecture.md
-updated: 2026-12-13
+  - reading/no-receipt-no-deploy.md
+updated: 2026-12-27
 ---
 
 # The AI Factory

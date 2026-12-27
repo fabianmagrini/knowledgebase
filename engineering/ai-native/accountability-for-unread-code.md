@@ -37,8 +37,9 @@ related:
   - reading/preceptorship-for-early-career-engineers.md
   - case-studies/ramp-inspect-agent-platform.md
   - case-studies/two-person-software-factory.md
+  - reading/no-receipt-no-deploy.md
 source: "https://addyo.substack.com/p/the-code-nobody-reads; https://alifeengineered.substack.com/p/on-the-death-of-amazons-writing-culture"
-updated: 2026-12-13
+updated: 2026-12-27
 ---
 
 # Accountability for Unread Code

@@ -14,6 +14,7 @@ related:
   - engineering/ai-native/harness-engineering.md
   - case-studies/uber-agent-skills-platform.md
   - tools/claude-code-steering-mechanisms.md
+  - reading/no-receipt-no-deploy.md
 source: "https://blog.primeradiant.com/external-sandboxes-for-coding-agents/"
 updated: 2026-12-27
 ---

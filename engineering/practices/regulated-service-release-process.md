@@ -5,7 +5,7 @@ description: "The strategy for regulated or high-risk services is trunk + releas
 tags: [ci-cd, git, security, microservices, governance]
 topic: engineering/practices
 status: notes
-updated: 2026-11-21
+updated: 2026-12-27
 related:
   - engineering/practices/polyrepo-branching-strategy.md
   - engineering/ai-native/ci-cd-ai-engineering.md
@@ -22,6 +22,7 @@ related:
   - engineering/practices/database-migration-strategies.md
   - product/predictability-vs-outcomes.md
   - case-studies/rewind-ai-pr-approval.md
+  - reading/no-receipt-no-deploy.md
 ---
 
 # Release Process for Regulated and High-Risk Services

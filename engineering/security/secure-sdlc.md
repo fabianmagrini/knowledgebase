@@ -21,7 +21,8 @@ related:
   - engineering/ai-native/activity-metrics-obsolete.md
   - case-studies/anthropic-formal-verification-at-scale.md
   - engineering/security/post-quantum-migration.md
-updated: 2026-12-19
+  - reading/no-receipt-no-deploy.md
+updated: 2026-12-27
 ---
 
 # Secure SDLC (DevSecOps)
@@ -42,7 +43,7 @@ dependencies, so the automated checks must absorb what human review no longer ca
 | **SCA** (dependency scanning) | Known-vulnerable or outdated packages |
 | **License compliance** | Incompatible/again-risky dependency licenses |
 | **Container scanning** | Vulnerable base images and layers |
-| **SBOM + provenance/signing** | Supply-chain integrity — what's in the artifact and that it's authentic |
+| **SBOM + provenance/signing** | Supply-chain integrity — what's in the artifact and that it's authentic. Worked through as a deploy gate (SLSA, in-toto, Sigstore; signed receipts checked at admission) in [No Receipt, No Deploy](../../reading/no-receipt-no-deploy.md) |
 
 Place cheap, high-signal checks first; fail fast.
 
@@ -59,4 +60,5 @@ Place cheap, high-signal checks first; fail fast.
 ## Status
 
 Starter note — seeds the `security/` section. Expand with dedicated notes on threat
-modeling, supply-chain security (SLSA), and secrets management as they're captured.
+modeling, supply-chain security, and secrets management as they're captured. Supply-chain provenance
+is started in [No Receipt, No Deploy](../../reading/no-receipt-no-deploy.md).

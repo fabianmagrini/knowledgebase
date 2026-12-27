@@ -22,8 +22,9 @@ related:
   - languages-and-frameworks/go-agentic-language.md
   - case-studies/anthropic-formal-verification-at-scale.md
   - sre/ai-sre-and-the-incident-path.md
+  - reading/no-receipt-no-deploy.md
 source: "https://www.anthropic.com/engineering/redesigning-source-control"
-updated: 2026-10-31
+updated: 2026-12-27
 ---
 
 # Anthropic's Scion — Source Control at Agent Scale
