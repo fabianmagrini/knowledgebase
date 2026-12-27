@@ -31,8 +31,9 @@ related:
   - engineering/ai-native/agentic-verification.md
   - languages-and-frameworks/rust-for-agentic-development.md
   - case-studies/two-person-software-factory.md
-source: "https://generativeprogrammer.com/p/stop-babysitting-your-coding-agent"
-updated: 2026-12-13
+  - case-studies/uber-agent-skills-platform.md
+source: "https://generativeprogrammer.com/p/stop-babysitting-your-coding-agent; https://tessl.io/blog/the-engineering-loops-that-make-a-software-factory-trustworthy"
+updated: 2026-12-27
 ---
 
 # Backpressure Loops for Coding Agents
@@ -132,6 +133,44 @@ test, type, linter rule, build check, browser assertion, error message, or scrip
 skill is less about asking agents to try harder and more about **designing feedback loops that
 make poor output hard to accept**, shifting the human role from continuous validator to architect
 of the validation system.
+
+### Two limits on the rule, from Knox
+
+Dru Knox (Tessl, December 2026, [from a conference talk](https://tessl.io/blog/the-engineering-loops-that-make-a-software-factory-trustworthy))
+states the same principle (*"a comment that repairs one diff has local value; a better environment
+can prevent the same mistake across many diffs"*) and adds two things the rule above misses. His
+account is practice from his own team's factory, **with no figures of any kind**.
+
+**The rule only fires on mistakes someone sees.** "Correct it twice" needs a human to notice. Some
+waste never reaches a human:
+
+> A coding agent can open a perfectly usable pull request while quietly wasting six attempts on an
+> issue-tracker API.
+
+The output passed. The waste showed up only in the **traces**, as failed attempts before the useful
+work. The fix was a small script that performed the API operations. So the trigger needs a second
+source: a recurring pass over agent traces, CI results and PR comments, looking for unusually long
+runs and repeated failures, and filing environment changes for what it finds. That is the inferred
+counterpart to the *papercuts* channel in [Uber's Agent Skills
+Platform](../../case-studies/uber-agent-skills-platform.md), where the agent **reports** the friction
+itself.
+
+**The rule only adds.** Every repeated mistake becomes another check, and nothing in the rule ever
+removes one. Knox treats test weight as a defect too:
+
+> A larger suite is not automatically a stronger suite.
+
+Tests that duplicate guarantees the language already gives, and elaborate fixtures that cause
+filesystem races and flaky tests, cost feedback speed and erode trust in red builds. His test-health
+loop runs both ways. A nightly mutation run (Stryker, for TypeScript) files issues for surviving
+mutants, because *"high coverage can coexist with weak assertions"*, while the same loop prunes the
+weight. A flaky test is especially expensive here, because an agent cannot tell a flake from a real
+failure.
+
+One guard applies to both. The signals that drive these loops (PR volume, cost per PR, review rounds,
+time to merge, file length, cohesion) are **baselines for spotting divergence, not targets**: a
+file-length threshold is *"a reason to investigate, rather than proof that a module is badly
+designed."*
 
 ## Relationship to other notes
 

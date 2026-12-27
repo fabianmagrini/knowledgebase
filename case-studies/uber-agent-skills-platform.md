@@ -20,8 +20,9 @@ related:
   - engineering/ai-native/harness-engineering.md
   - case-studies/perplexity-harness-architecture.md
   - standards/agent-interop-protocols.md
+  - engineering/ai-native/agent-backpressure-loops.md
 source: "https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/"
-updated: 2026-12-19
+updated: 2026-12-27
 ---
 
 # Uber's Agent Skills Platform
@@ -143,7 +144,9 @@ been written for:
 
 This is a feedback channel the repo did not hold. Ibryam's *observability* discipline clusters
 traces to *infer* misbehaving skills; papercuts have the agent **report** the friction it hit, in
-the moment, with context. The agent is the first user to notice and the cheapest to ask. In the
+the moment, with context. The agent is the first user to notice and the cheapest to ask. The inferred
+form is in [Backpressure Loops](../engineering/ai-native/agent-backpressure-loops.md#two-limits-on-the-rule-from-knox):
+a recurring pass over traces for friction behind PRs that passed. In the
 Fawkes maintenance factory the same loop runs on human signals: PR comments, iterations and
 rejections feed skill improvements, and **blocked PRs become eval cases**.
 
