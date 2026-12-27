@@ -13,8 +13,9 @@ related:
   - engineering/ai-native/ai-gateway-control-plane.md
   - engineering/ai-native/harness-engineering.md
   - case-studies/uber-agent-skills-platform.md
+  - tools/claude-code-steering-mechanisms.md
 source: "https://blog.primeradiant.com/external-sandboxes-for-coding-agents/"
-updated: 2026-12-05
+updated: 2026-12-27
 ---
 
 # External Sandboxes for Coding Agents

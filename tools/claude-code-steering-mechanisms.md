@@ -18,8 +18,9 @@ related:
   - standards/agent-interop-protocols.md
   - case-studies/meta-forum-ai-native-build.md
   - case-studies/x-web-rewrite.md
-source: "https://generativeprogrammer.com/p/10-claude-code-steering-mechanisms"
-updated: 2026-11-12
+  - reading/external-sandboxes-for-coding-agents.md
+source: "https://generativeprogrammer.com/p/10-claude-code-steering-mechanisms; https://addyo.substack.com/p/testing-for-coding-agents"
+updated: 2026-12-27
 ---
 
 # Claude Code Steering Mechanisms
@@ -74,6 +75,13 @@ The author's decision tree starts with one question:
 
 - **Don't repeat an instruction across mechanisms.** "Never edit production migrations" belongs
   in permissions or a hook as a hard boundary — not as `CLAUDE.md` prose the model might forget.
+  But check what the hook actually covers: [Addy Osmani](https://addyo.substack.com/p/testing-for-coding-agents)
+  notes that a hook blocking test edits applies only to the *editing* tools, so the agent can
+  still change the file with `sed` from the shell. His backstop is CI plus required review for
+  changes to the protected folder. It is the mirror of the gap in
+  [External Sandboxes](../reading/external-sandboxes-for-coding-agents.md), where the shell was
+  sandboxed and the file tools were not: **a control is only as good as its coverage of the tool
+  surface, in both directions.**
 - **Load context strategically.** Path-scoped rules, nested `CLAUDE.md` files, and skill bodies
   return only when relevant; keep `alwaysLoad` MCP tools sparse.
 - **Match mechanism to consequence.** Prose *guides* reasoning; schemas, tests, and hooks

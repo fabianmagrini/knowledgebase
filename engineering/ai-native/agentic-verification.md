@@ -40,8 +40,8 @@ related:
   - case-studies/uber-agent-skills-platform.md
   - sre/ai-sre-and-the-incident-path.md
   - reading/broker-workbench-agentic-sdlc.md
-source: "https://addyo.substack.com/p/agentic-verification; https://tanstack.com/blog/introducing-tanstack-oracles"
-updated: 2026-12-13
+source: "https://addyo.substack.com/p/agentic-verification; https://tanstack.com/blog/introducing-tanstack-oracles; https://addyo.substack.com/p/testing-for-coding-agents"
+updated: 2026-12-27
 ---
 
 # Agentic Verification
@@ -147,14 +147,15 @@ the framework cannot guarantee and someone has to review.
 ## Verifying the verifier
 
 Everything above is about making the oracle *independent* of the generator. The next question is
-whether the oracle *works* — and three sources recorded here arrived at the same answer
-independently within a fortnight: **a check is not trusted until it has been seen to fail.**
+whether the oracle *works* — and four sources recorded here arrived at the same answer
+independently within a month: **a check is not trusted until it has been seen to fail.**
 
 | Source | Mechanism |
 |---|---|
 | [A Two-Person Software Factory](../../case-studies/two-person-software-factory.md) | Every PR breaks its own fix to show a named test failing; every guard has a self-test proving it can fail before it is trusted to pass |
 | [Uber's Agent Skills Platform](../../case-studies/uber-agent-skills-platform.md) | *"A 100% pass rate may mean an eval is missing meaningful changes"* — a saturated eval has stopped measuring |
 | [TanStack Oracles](https://tanstack.com/blog/introducing-tanstack-oracles) | Calibrations, reach checks and mutation gap analysis, below |
+| [Addy Osmani, *Testing for coding agents*](https://addyo.substack.com/p/testing-for-coding-agents) | For a TLA+ model: have the agent **deliberately break the design and confirm the model checker complains** before trusting it — the same test applied to a formal spec |
 
 Kyle Mathews' *Introducing TanStack Oracles* (December 2026) is the most developed of the three,
 because it treats the oracle as something with its own failure modes. Its framework states required
